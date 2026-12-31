@@ -8,7 +8,7 @@
 
 [![Build APK](https://github.com/Prismatic-Lab/radpa/actions/workflows/build.yml/badge.svg)](https://github.com/Prismatic-Lab/radpa/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/Prismatic-Lab/radpa?label=%D9%86%D8%B3%D8%AE%D9%87)](https://github.com/Prismatic-Lab/radpa/releases/latest)
-![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
+![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue) ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
 
 **[⬇️ دانلود آخرین نسخه](https://github.com/Prismatic-Lab/radpa/releases/latest)**
 
@@ -80,6 +80,10 @@
 ## ⚠️ هشدار
 
 ردپا ابزار کمکی است و جای تجربه، نقشهٔ کاغذی، راهنمای محلی و هماهنگی با هلال‌احمر را نمی‌گیرد. اطلاعات قله‌ها ممکن است قدیمی باشد. GPS و پیامک در کوهستان همیشه قابل اعتماد نیستند.
+
+## مجوز
+
+ردپا نرم‌افزار آزاد است و با مجوز [GPL-3.0](LICENSE) منتشر می‌شود: می‌توانید استفاده، تغییر و بازنشرش کنید، به شرط اینکه نسخهٔ تغییریافته هم با همین مجوز و همراه کدش منتشر شود.
 
 ## سپاس
 
