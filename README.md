@@ -1,9 +1,101 @@
-# ردپا (Radpa) — Persian hiking & mountaineering app for Android
+<div dir="rtl" align="center">
+
+# ⛰️ ردپا
+
+**دفترچهٔ کوه‌نوردی فارسی، آفلاین و امن برای اندروید**
+
+مسیرت را ثبت کن، گم نشو، و اگر اتفاقی افتاد، کسی خبردار شود.
+
+[![Build APK](https://github.com/Prismatic-Lab/radpa/actions/workflows/build.yml/badge.svg)](https://github.com/Prismatic-Lab/radpa/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/Prismatic-Lab/radpa?label=%D9%86%D8%B3%D8%AE%D9%87)](https://github.com/Prismatic-Lab/radpa/releases/latest)
+![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
+
+**[⬇️ دانلود آخرین نسخه](https://github.com/Prismatic-Lab/radpa/releases/latest)**
+
+<img src="docs/stats-dark.png" width="30%"> <img src="docs/stats-light.png" width="30%"> <img src="docs/stats-hc.png" width="30%">
+
+<sub>تم شب، تم «دفترچهٔ روز» و کنتراست بالا</sub>
+
+</div>
+
+<div dir="rtl">
+
+## چرا ردپا؟
+
+بیشتر اپ‌های کوه‌نوردی انگلیسی‌اند، به اینترنت وابسته‌اند و قله‌های ایران را نمی‌شناسند. ردپا از اول برای کوه‌نورد ایرانی ساخته شده: تمام‌فارسی و راست‌به‌چپ، با تاریخ شمسی و اعداد فارسی، و جایی که آنتن نیست هم کار می‌کند.
+
+## امکانات
+
+### 🗺️ مسیر و نقشه
+- ثبت مسیر با GPS حتی با صفحهٔ خاموش
+- نقشهٔ توپوگرافی آفلاین و دانلود منطقه
+- وارد کردن GPX، دنبال کردن مسیر و **هشدار خروج از مسیر**
+- نمودار ارتفاع و نمای سه‌بعدی مسیر بعد از برنامه
+
+### 🆘 ایمنی
+- **SOS با پیامک** همراه مختصات، بدون نیاز به اینترنت
+- تشخیص سقوط و بی‌حرکتی: «خوبی؟» و اگر جواب ندادی، پیامک خودکار
+- آلارم ساعت برگشت و ارسال ردپای پیامکی هر ۳۰ یا ۶۰ دقیقه
+- تماس سریع ۱۱۲ و ۱۱۵، مختصات درشت، چراغ‌قوهٔ SOS و سوت
+
+### 📒 دفترچه و آمار
+- دفترچهٔ برنامه‌ها با تاریخ شمسی، همراهان، عکس و سختی
+- آمار ماهانه و سالانه و رکوردها
+- چک‌لیست تجهیزات: یک‌روزه، زمستانی، چندروزه و دماوند
+- بودجهٔ برنامه به تومان
+
+### 🧭 ابزارها
+- قطب‌نما، ارتفاع‌سنج، طلوع و غروب، نقاط مهم
+- هواشناسی کوهستان
+- اتصال به Health Connect و گام‌شمار
+
+### 🏔️ قله‌های ایران
+- کتابخانهٔ ۳۰ قله با ارتفاع بررسی‌شده، مسیر و پناهگاه (هرجا منبع داشت)
+- برنامهٔ تمرینی برای آمادگی قلهٔ هدف
+- پشتیبان‌گیری و بازیابی در یک فایل
+
+<div align="center">
+<img src="docs/compass.png" width="40%">
+<br><br>
+<img src="docs/icons.png" width="80%">
+<br><sub>تصاویر از اجزای واقعی رابط، رندرشده خارج از گوشی</sub>
+</div>
+
+## طراحی
+
+حال‌وهوای «دفترچهٔ نقشه‌برداری در شب»: خطوط تراز، رنگ‌های خاکی و نارنجی هشدار، آیکون‌های دست‌ساز و فونت وزیرمتن. سه حالت نمایش دارد: تیره، روشن و خودکار، و برای هر دو تم حالت کنتراست بالا.
+
+## نصب
+
+1. فایل APK را از [Releases](https://github.com/Prismatic-Lab/radpa/releases/latest) دانلود کن.
+2. نصب از منابع ناشناس را برای مرورگر یا مدیر فایل مجاز کن.
+3. بعد از اولین اجرا، دسترسی موقعیت «همیشه»، اعلان و پیامک را بده و ردپا را از بهینه‌سازی باتری خارج کن تا ثبت مسیر قطع نشود.
+
+نسخه‌های جدید روی نسخهٔ قبلی نصب می‌شوند و داده‌ها می‌مانند.
+
+## حریم خصوصی
+
+ردپا حساب کاربری، تبلیغ و ردیاب ندارد. مسیرها و دفترچه فقط روی گوشی خودت می‌مانند. اینترنت فقط برای کاشی‌های نقشه و هواشناسی (Open-Meteo) استفاده می‌شود.
+
+## ⚠️ هشدار
+
+ردپا ابزار کمکی است و جای تجربه، نقشهٔ کاغذی، راهنمای محلی و هماهنگی با هلال‌احمر را نمی‌گیرد. اطلاعات قله‌ها ممکن است قدیمی باشد. GPS و پیامک در کوهستان همیشه قابل اعتماد نیستند.
+
+## سپاس
+
+داده‌های نقشه © مشارکت‌کنندگان [OpenStreetMap](https://www.openstreetmap.org/copyright) و [OpenTopoMap](https://opentopomap.org) · هواشناسی [Open-Meteo](https://open-meteo.com) · فونت [وزیرمتن](https://github.com/rastikerdar/vazirmatn) (SIL OFL 1.1)
+
+</div>
+
+---
+
+## For developers
+
 
 Package `com.sivr.radpa` · versionName 0.3.1 / versionCode 4 · minSdk 26 · target/compile 36 · RTL Persian UI.
 Plain framework Java (no AndroidX, no Gradle, no native code). Target device: Realme C67 (Android 14).
 
-## Rebuild
+### Rebuild
 ```
 sh build.sh            # runs host unit tests first, then aapt2 → javac → R8 → align → apksigner
 sh test/run.sh         # host-JVM tests only (pure logic in com.sivr.radpa.core)
@@ -17,7 +109,7 @@ Override with `SIGN_KS=… SIGN_PASS=… SIGN_ALIAS=…`.
 
 To bump the version, edit `VERSION_NAME` / `VERSION_CODE` in `build.sh` and `BuildInfo.java` (the «دربارهٔ ردپا …» row in `MoreScreen` reads `BuildInfo`; `AboutActivity` reads the real version from the package).
 
-## Layout
+### Layout
 - `src/com/sivr/radpa/core/` pure Java, host-tested: Jalali calendar, Persian digits, geodesy (distance, DMS, UTM, distance-to-polyline),
   TrackStats (distance / moving time / ascent-descent with smoothing + hysteresis), GPX read/write (incl. wpt type/sym/desc), sunrise/sunset
   (+ civil twilight, horizon dip), tile math, procedural contour lines, SOS SMS text, Morse timing.
@@ -44,3 +136,6 @@ Visual QA harness (not shipped): `sh tools/render/render.sh` — an AWT-backed `
 Views (`T`, `Icons`, `BottomNav`, charts, compass, ladder, sun arc, toggles…) to PNG in all four palettes (`tools/render/harness/Harness.java`, output `tools/render/out/`).
 
 See `NOTES-PHASES.md` for what is done, what is pending, and the database schema.
+
+### CI
+`.github/workflows/build.yml` runs the host tests and builds a signed APK on every push to `main`. Pushing a tag `vX.Y.Z` also publishes a GitHub Release with the APK. The keystore and its password live only in the encrypted repository secrets `SIGN_KS_B64` and `SIGN_PASS`.
