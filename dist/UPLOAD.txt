@@ -1,0 +1,30 @@
+radpa-0.1.0 (versionCode 1) — uploaded 2026-12-16 anonymously to qu.ax
+page:   https://qu.ax/rnYXX      (direct: https://qu.ax/x/rnYXX.zip — needs a browser User-Agent/Referer; plain curl gets the HTML page)
+expires: 2027-01-15 20:18 UTC (2027-01-15 23:48 Tehran)
+zip sha256: ea8710a2127e8c5a2f7fe9da8a5e3a630a4158520da992710cadedf2afc65bfc (346,111 bytes)
+apk sha256: ee221cd4becce8ab23e99cd576693c6041072df8a9f536c6ce98762013fdb8f5 (517,110 bytes)
+verified: anonymous re-download, zip + apk sha256 match
+
+radpa-0.2.0 (versionCode 2) — uploaded 2026-12-16 anonymously to qu.ax (curl -F "files[]=@radpa-0.2.0.zip" https://qu.ax/upload.php)
+page:   https://qu.ax/QKAHO      (direct: https://qu.ax/x/QKAHO.zip — needs a browser User-Agent/Referer)
+expires: 2027-01-15 20:52 UTC (2027-01-16 00:22 Tehran)
+zip sha256: 010499e82bfdfa4dadf9376768fce4f4b0ed482876b64090a5050a316dc6bf56 (414,545 bytes)
+apk sha256: f312194ebb8c1deb5b270c9eacbfc3b9722aa566b2b727b6da6a87aed3751efa (586,743 bytes)
+signer cert sha256: fad44ea48a560b8bf471bbd93ae9dd940ed2fa111e95bdf56435a5188566152f (same as 0.1.0 → installs as update)
+verified: anonymous re-download, zip + apk sha256 match
+
+radpa-0.3.0 (versionCode 3) — uploaded 2026-12-17 anonymously to qu.ax (curl -F "files[]=@radpa-0.3.0.zip" https://qu.ax/upload.php)
+page:   https://qu.ax/qE9p4      (direct: https://qu.ax/x/qE9p4.zip — needs a browser User-Agent/Referer)
+expires: 2027-01-16 04:57 UTC (2027-01-16 08:27 Tehran)
+zip sha256: 373ed18160d588cd1e6cb875ce55bb990902b99bb65b0a589bd5d867a57fa8e3 (470,237 bytes)
+apk sha256: cf8fb73bce42f42bd7f70ba9ab3ae04d71e9a8bd0e5f3a94adc859d5441d485e (640,067 bytes)
+signer cert sha256: fad44ea48a560b8bf471bbd93ae9dd940ed2fa111e95bdf56435a5188566152f (same as 0.1.0/0.2.0 → installs as update; DB migrates v2→v3)
+verified: anonymous re-download, zip + apk sha256 match
+
+radpa-0.3.1 (versionCode 4) — uploaded 2026-12-17 anonymously to qu.ax (curl -F "files[]=@radpa-0.3.1.zip" https://qu.ax/upload.php)
+page:   https://qu.ax/0xQS0      (direct: https://qu.ax/x/0xQS0.zip — needs a browser User-Agent/Referer)
+expires: 2027-01-16 06:20 UTC (2027-01-16 09:50 Tehran)
+zip sha256: 8d473cdbde6abbe6f539cba9a275959bf5e0c00fa3bd62f4608fd8e6cd8ae973 (477,584 bytes)
+apk sha256: eee74bb87aa20c79be07f67464c9f82458f1add6ae9d920a2949094f49a2e07b (648,476 bytes)
+signer cert sha256: fad44ea48a560b8bf471bbd93ae9dd940ed2fa111e95bdf56435a5188566152f (same key → installs over 0.1.0–0.3.0; no DB change)
+verified: anonymous re-download, zip + apk sha256 match

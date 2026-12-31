@@ -1,0 +1,76 @@
+{{short description|Mountain in Iran}}
+{{other uses}}
+{{Infobox mountain
+| name = Alvand
+| image = Alvand 2007.jpg
+| image_caption = 
+| elevation_m = 3580
+| elevation_ref = <ref name="peaklist">{{cite web |url=http://peaklist.org/WWlists/ultras/iran.html |title=Iran - 54 Mountain Summits with Prominence of 1,500 meters or greater |publisher=Peaklist.org |access-date=2013-02-09}}</ref>
+| prominence_m = 1654
+| prominence_ref = <ref name="peaklist"/>
+| listing = [[Ultra prominent peak|Ultra]]
+| location = [[Hamedan]], [[Iran]]
+| range = [[Zagros Mountains]]
+| pushpin_map = Iran
+| pushpin_relief=1
+| map_caption = Iran#Asia
+| coordinates = {{coord|34|39|51|N|48|29|12|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref = <ref name="peaklist"/>
+| type = 
+| age = 
+| last_eruption = 
+| first_ascent = 
+| easiest_route =
+}}
+[[File:980622-AlvandSummit-IMG 8107-2.jpg|alt=Alvand Summit|thumb|upright|Alvand Summit, [[Hamadan|Hamedan]], [[Iran]]]]
+'''Alvand''' ({{Langx|fa|الوند}}) is a subrange of the [[Zagros Mountains]] in [[western Iran]] located {{convert|10|km|mile|abbr=on}} south of the city of [[Hamadan]] in [[Hamadan province]]. Its summit has an elevation of {{convert|3580|m|ft|abbr=on}}.<ref name="Ehlers 1989">{{cite web |last1=Ehlers |first1=E. |title=ALVAND KŪH |url=https://iranicaonline.org/articles/alvand-kuh-mountain-range |website=Encyclopaedia Iranica |access-date=12 October 2022}}</ref> The main body of the Alvand range extends for about 50&nbsp;km from east to west, while their maximum north–south width is about 30&nbsp;km.<ref name="Ehlers 1989"/> Formed as part of the Zagros [[orogeny]] in the late [[Jurassic]] and early [[Cretaceous]], the mountains rise sharply from the surrounding plains and are scored by many deep valleys.<ref name="Ehlers 1989"/> The mountains are mostly [[granite]] and [[diorite]], which are types of [[intrusive rock]].<ref name="Ehlers 1989"/>
+
+The area was once covered by a light oak forest,<ref name="Ehlers 1989"/> but extensive deforestation in historical times has reduced this to only a small area, mostly in the valleys.<ref name="Adka'i 2003">{{cite web |last1=Adka'i |first1=Parviz |title=HAMADĀN i. GEOGRAPHY |url=https://iranicaonline.org/articles/hamadan-i |website=Encyclopaedia Iranica |access-date=12 October 2022}}</ref> Today, the higher altitudes have a sparse cover of grass, while grass cover grows more thickly around springs and streams.<ref name="Ehlers 1989"/> One important plant that commonly grows in the Alvand valleys is the ''gavar'' or [[Astragalus (plant)|goat's thorn]], which produces the gum known as [[tragacanth]], which is used in medicine and industry.<ref name="Adka'i 2003"/>
+
+Although no settlements exist on the mountains themselves, the valleys and surrounding plains are home to many towns and villages.<ref name="Ehlers 1989"/> Several major cities lie at the foot of the Alvand range, including Hamadan, [[Malayer]], and [[Tuyserkan]].<ref name="Ehlers 1989"/> These settlements are supported by a highly productive agricultural base which includes wheat growing and livestock breeding (sheep, goats, and cattle).<ref name="Ehlers 1989"/> This agricultural prosperity comes from the combination of a favorable highland climate and an abundance of water flowing down from the Alvand mountains.<ref name="Ehlers 1989"/>
+
+The historic site of [[Ganj Nameh]], where two trilingual inscriptions were left in [[Achaemenid]] times, is located at the foot of the Alvand mountains, 10&nbsp;km south of Hamadan.<ref name="Ehlers 1989"/> The Alvand range forms a [[language border]] between [[Turkish language|Turkish]], [[Kurdish language|Kurdish]], [[Persian language|Persian]], and [[Luri language|Luri]].<ref name="Ehlers 1989"/>
+
+==Etymology==
+An unacademic website claims that "Alvand" is Avestan and comes from the Avestan language word "Aurvañt", which means "quick, swift, brave; a steed, horse, racer, warrior".<ref>{{cite web |url=https://www.avesta.org/avdict/avdict.htm|title=Avesta}}</ref>
+
+==Climate==
+Mount Alvand is situated in a geographical location that has a Mediterranean climate with spring rains.{{citation needed|date=September 2019}}
+
+==Hydrology==
+The Alvand range forms the main [[drainage divide|watershed]] in [[Hamadan province]], with most of the province's rivers arising from the [[snowmelt]] on Mount Alvand and then flowing either north or south.<ref name="Adka'i 2003"/> Generally, the rivers on the north side of the mountain are mostly seasonal, while those on the south side flow year-round.<ref name="Adka'i 2003"/>
+
+The main rivers on the north side of Mount Alvand are the [[Talvar River|Talvar]] and the [[Qurichay]] (aka Siahrud).<ref name="Adka'i 2003"/> The Talvar begins at Kuh-e Safid in the northwest and ultimately joins the [[Sefidrud]], the longest river in Iran, which flows to the [[Caspian Sea]].<ref name="Adka'i 2003"/> The Qurichay, meanwhile, begins in the highlands between Hamadan and Malayer.<ref name="Adka'i 2003"/> It passes through the northern Alvand highlands and eventually drains into [[Lake Qom]].<ref name="Adka'i 2003"/>
+
+The main rivers on the south side are the [[Gamasiab]] and the [[Qelqelrud]] (itself a tributary of the Gamasiab).<ref name="Adka'i 2003"/> The Gamasiab is another name for the [[Karkheh River]] in its upper course.<ref name="Adka'i 2003"/> Its headwaters, known as the Sarab-e Gamasiab, are located southeast of [[Nahavand]].<ref name="Adka'i 2003"/> The river then crosses the Nahavand plain and is joined by the Malayer River as well as the Qelqelrud.<ref name="Adka'i 2003"/>
+
+Another river system, the [[Abshineh Rud]], has its source on Alvand's eastern slopes.<ref name="Ehlers 1983">{{cite web |last1=Ehlers |first1=E. |title=ĀBŠĪNA HAMADĀN RŪD |url=https://iranicaonline.org/articles/absina-hamadan-rud |website=Encyclopaedia Iranica |access-date=12 October 2022}}</ref> It flows north to the ''[[kavir]]'' of Qom, but because a lot of its water is used for irrigation, it only actually reaches the ''kavir'' after very wet winters.<ref name="Ehlers 1983"/> It reaches its peak flow during March and April and dries up almost completely during the summer.<ref name="Ehlers 1983"/>
+
+==Nomadism==
+The Alvand highlands are the traditional pastures for several nomadic tribes.<ref name="Ehlers 1989"/> The [[Torkeshvand]], who speak the [[Laki language]], have their [[yaylak|summer pasture]] on the western slopes of Alvand, while the [[Yarimtoghlu]] have theirs on the east side.<ref name="Ehlers 1989"/> A third group that belongs to the [[Shahsevan]] also comes to the east side, but only in small numbers.<ref name="Ehlers 1989"/> Since the 20th century, sedentary agriculture and livestock breeding has expanded significantly into what used to be nomadic territory.<ref name="Ehlers 1989"/>
+
+==Gallery==
+<gallery>
+File:Alvand 2006.jpg|Alvand Summit, Summer 2006
+File:Kalagh-lane.jpg|Kalagh lane (crow's nest)
+File:00100dPORTRAIT 00100 BURST20190329121317458 COVER.jpg|The summit winter
+File:980622-AlvandSummit-IMG 8182-2.jpg|alt=Alvand Summit, Hamedan, Iran|Alvand Summit, [[Hamadan|Hamedan]], [[Iran]]
+File:980622-AlvandSummit-IMG 8144-2.jpg|Summit
+</gallery>
+
+== See also ==
+* [[List of mountains in Iran]]
+* [[List of ultras of West Asia]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{commons category}}
+* [http://www.summitpost.org/mountain/rock/153035/alvand.html Profile at SummitPost.Org]
+* [http://www.peakbagger.com/peak.aspx?pid=13194 "Kuh-e Alvand, Iran" on Peakbagger]
+{{Hamadan Province}}
+
+[[Category:Mountain ranges of Iran]]
+[[Category:Landforms of Hamadan province]]
+[[Category:Ultra-prominent peaks of Asia]]

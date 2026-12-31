@@ -1,0 +1,1 @@
+package android.graphics; public class ColorMatrix { public ColorMatrix(){} public ColorMatrix(float[] a){} public void set(float[] a){} public void setScale(float a,float b,float c,float d){} public void setSaturation(float s){} public void postConcat(ColorMatrix m){} }

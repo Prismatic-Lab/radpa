@@ -1,0 +1,49 @@
+{{Short description|Sub-range in the central Zagros Mountains, Iran}}
+{{Redirect|Zard Kuh|the village in Iran|Zard Kuhi}}
+{{Infobox mountain
+| name = Zard-Kuh
+| native_name = {{Native name|fa|زردکوه}}
+| image = View of Zardkuh.jpg
+| pushpin_map = Iran
+| location = [[Iran]]
+| elevation_m = 4221
+| elevation_ref = <ref name="peaklist">[http://www.peaklist.org/WWlists/ultras/iran.html "Iran: 54 Mountain Summits with Prominence of 1,500 meters or greater"] Peaklist.org. Sources differ significantly on the elevation of this peak. [http://www.peakbagger.com/peak.aspx?pid=10464 Peakbagger], for example, gives an elevation of 4,548 m and a [[topographic prominence|prominence]] of 2,443 m. Retrieved 2012-04-29.</ref>
+| prominence_m = 2095
+| prominence_ref = <ref name="peaklist"/>
+| listing = [[Ultra prominent peak|Ultra]]
+| translation = Yellow Mountain
+| language = [[Persian language|Persian]]
+| range = [[Zagros Mountains]]
+| coordinates = {{coord|32|21|52|N|50|4|39|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| type = 
+| age = 
+| first_ascent =
+}}
+[[File:Kouhrang-Biregan.jpg|thumb]]
+'''Zard-Kuh''', also '''Zard Kuh-e Bakhtiari''' ({{langx|fa|زردکوه بختیاری|4=Bakhtiari Yellow Mountain}}, alternatively '''Zardkuh''' or '''Zarduh Kuh'''),<ref>Rawlinson, George. 2002. [https://books.google.com/books?id=uVBvI4bH-wEC&pg=PA135&lpg=PA135 ''The Seven Great Monarchies of the Ancient Eastern World (Vol. 2: Babylonia, Media and Persia)'']</ref> is a [[Mountain range#Divisions and categories|sub-range]] in the central [[Zagros Mountains]], [[Iran]].
+
+With an elevation of {{Convert|4221|m|ft|abbr=out}}, its highest peak "Kolonchin" is located in the [[Kuhrang County]], in the [[Chaharmahal and Bakhtiari province]] of [[Iran]].<ref>Microsoft Encarta World Atlas, 2001, Microsoft Corporation</ref> The [[Karun]] and also [[Zayanderud]] rivers originate in the [[Zagros Mountains]] near the Zard-Kuh. There are small [[glacier]]s on the mountain owing to the relatively high [[precipitation (meteorology)|precipitation]], which are the only glaciers in the [[subtropics]] outside the [[Himalayas]], [[Andes]] and [[Trans-Mexican Volcanic Belt]].<ref>[https://pubs.usgs.gov/pp/p1386g/iran.pdf Glaciers of Iran]</ref>
+
+Geologically, the Zard-Kuh is situated in the [[Sanandaj]]-[[Sirjan]] geologic and structural zone of Iran and is mainly made of [[Cretaceous]] [[limestone]].<ref>Geological Map of Iran, [[National Geoscience Database of Iran]], www.ngdir.ir</ref>
+
+The documentary ''[[Grass (1925 film)|Grass]]'' captures on film the [[Bakhtiari people|Bakhtiari]] tribe's crossing of Zard-Kuh.
+
+== See also ==
+* [[List of ultras of West Asia]]
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [http://www.peakbagger.com/peak.aspx?pid=10464 peakbagger.com]
+
+{{Authority control}}
+
+[[Category:Mountain ranges of Iran]]
+[[Category:Zagros Mountains]]
+[[Category:Landforms of Chaharmahal and Bakhtiari province]]
+[[Category:Four-thousanders of the Zagros]]
+[[Category:Ultra-prominent peaks of Asia]]
+
+
+{{ChaharmahalBakhtiari-geo-stub}}

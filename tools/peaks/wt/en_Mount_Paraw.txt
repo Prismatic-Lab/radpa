@@ -1,0 +1,57 @@
+{{Short description|Mountain in Iran}}
+{{about|the mountain|the outrigger sail boat|Paraw}}
+{{Infobox mountain
+| name = Parâw
+| image = کوه پرآو - کرمانشاه.jpg
+| image_caption = View of Parâw covered with snow from the top of [[Mount Meywala]]
+| elevation_m = 3390
+| elevation_ref = <ref>{{Cite web|url=http://www.zagroskooh.ir/post-241.aspx|title = صعود به قله پراو کرمانشاه}}</ref>
+| prominence_m = 
+| prominence_ref = 
+| parent_peak = 
+| location = NE [[Kermanshah]], [[Kermanshah province]]
+| pushpin_map = Iran
+| pushpin_relief = 1
+| map_caption = Location in Iran
+| pushpin_label_position = bottom
+| listing = [[Three-thousander|Three thousanders]]
+| range = [[Zagros Mountains|Zagros]]
+| coordinates = {{coord|34.392|N|47.237|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref = 
+| type = 
+| age = 
+| last_eruption = 
+| first_ascent = 1970 by an English exploration team
+| easiest_route = [[Chalabeh]] village
+}}
+'''Parâw''' ({{Langx|Ku|په‌ڕاو|4=Full of Water}}, {{Langx|fa|پراو}}) is a mountain located to the north east of [[Kermanshah]] city in western [[Iran]]. Parâw, with an approximate length of 80 km and an area of 880 square kilometres is part of the [[Zagros Mountains]].<ref>{{cite web|title=قلل و حدود جاده‌ای کوهستان پراو|url=http://es.wikiloc.com/wikiloc/view.do?id=5713022|publisher=Wikiloc – Rutas y puntos de interés GPS del Mundo}}</ref> Paraw is one of the 1515 [[List of Ultras of West Asia|Ultra-prominent peak]] of the world.
+
+==Geology==
+The mountain was uplifted during the [[Tertiary period|Tertiary]] geological period. Subsequently, in the [[Quaternary]] period, it assumed its present form.
+The composition of its rocks is mainly [[sedimentary]] and [[limestone]]. This has caused numerous caves and wells to be formed by erosion on the mountain.<ref>{{cite web|title=قلل و حدود جاده‌ای کوهستان پراو|url=http://es.wikiloc.com/wikiloc/view.do?id=5713022|publisher=Wikiloc – Rutas y puntos de interés GPS del Mundo}}</ref>
+
+==Highest cave==
+{{main|Ghar Parau}}
+Paraw cave or [[Ghar Parau]] is located at 3050 metres above sea level which is the highest cave in the world and well known as the Everest of world caves.<ref>{{cite news|title=play with death in most dangerous cave of Iran|url=http://www.isna.ir/news/94031106611/بازی-با-مرگ-در-خطرناکترین-غار-ایران-تصاویر|agency=Isna|date=1 June 2015|language=fa-IR}}</ref><ref>{{cite news|title=Paraw cave was registered as second national site of Kermanshah|url=http://www.farsnews.com/printable.php?nn=8811260327|work=farsnews.com|agency=Fars News}}</ref> this cave has a 751-meter depth and with D5 degree of difficulty recognized as one of hardest caves for caving.<ref>{{cite web|title=Global importance of Paraw|url=http://www.doe.ir/Portal/home/?news/196210/196231/362789/|website=Department of environment of Iran|language=Persian}}</ref> The British caving team which discovered the cave gave it the name of Ghar Parau.<ref>{{cite web|url=http://www.gharparau.org.uk/about/|title=The Ghar Parau Foundation|date=11 March 2012}}</ref> Five professional cavers have died in this cave.<ref>{{cite web|title=some pictures of murderer cave|url=http://www.yjc.ir/fa/news/5079841/تصاویری-از-غار-قاتل|website=YJc|language=fa-IR}}</ref>
+
+==Deepest cave of Asia==
+Jujar is the deepest cave in Asia and is located on the eastern face of Paraw. On 7 September 2015, Jujar cave was recognized as the deepest cave in Iran. An Iranian caving team consisting of 24 athletes discovered 806 meter and 8 centimeter of this cave. Before this achievement Paraw cave (also located on the mountain) was the deepest cave of Iran.<ref>{{cite web|title=Jujar, deepest cave of Iran has been discovered|url=http://www.irna.ir/fa/News/81752592/|language=Persian}}</ref> In August 2016, an international expedition started to explore the whole of the cave.<ref>{{cite web|title=Iran\Kermanshah Paraw Jujar cave summer 2016|url=http://www.irancaves.com/fa/newsdetail.aspx?ID=2439|website=Iran caves}}</ref> eventually they announced that they had successfully reached a depth of more than 1000 meters into the cave,<ref>{{cite news|title=Jujar, first cave in Iran with more than 1000 meter depth|url=http://www.farsnews.com/13950603001692|agency=Fars News|language=Persian}}</ref> thus Jujar became the deepest cave of Asia and Iran.
+
+==Second deep natural well==
+Ghala cave is a natural [[Water well|well]] located in outrace of Paraw. It reachesa depth of 559.6 meters and has been recognized as the second deepest natural well in the world.<ref>{{cite web|title=Ghala natural well is 2nd natural well in the world|url=http://www.hamshahrionline.ir/details/347654/Sport/Other#|website=Hamshahri online|date=27 September 2016|language=Persian}}</ref><ref>{{cite web|title=Ghal cave 2nd natural well of the world|url=http://wikimountain.ir/1395/06/غار-قلا-دومین-چاه-غار-عمیق-دنیا-3/|website=wiki mountain|language=fa-IR|date=13 March 2017}}</ref>
+
+==See also==
+* [[List of ultras of West Asia]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://www.gharparau.org.uk/ the Ghar Parau Foundation]
+
+{{DEFAULTSORT:Paraw}}
+[[Category:Zagros Mountains]]
+[[Category:Mountains of Kermanshah province]]
+[[Category:Three-thousanders of Asia]]
+[[Category:Mountains of Iran]]
+[[Category:Ultra-prominent peaks of Asia]]

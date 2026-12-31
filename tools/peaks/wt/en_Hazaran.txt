@@ -1,0 +1,53 @@
+{{Short description|Massif of the Central Iranian Plateau}}
+{{Infobox mountain
+| name = Hazaran
+| other_name = Kuh-e Hazar
+| image = Kuh-e Hazaran.jpg
+| image_caption = Kuh-e Hazaran seen from [[Rayen Castle]]
+| elevation_m = 4500
+| elevation_ref = <ref name="peaklist">[http://peaklist.org/WWlists/ultras/iran.html "Iran: 54 Mountain Summits with Prominence of 1,500 meters or greater"]. Peaklist.org. Retrieved 2014-05-25.</ref>
+| prominence_m = 2741
+| prominence_ref = <ref name="peaklist"/>
+| listing = [[Ultra prominent peak|Ultra]]
+| pushpin_map = Iran
+| map_caption = Location in Iran
+| map_size = 270
+| location = [[Central Iranian Plateau]],<br>[[Kerman Province]], Iran
+| range = A central Iranian range (Sahand-Bazman volcanic belt or range) east and parallel to the [[Zagros Mountains]]
+| coordinates = {{coord|29|30|42|N|57|16|18|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref = <ref name="peaklist"/>
+| type = 
+| age = 
+| first_ascent = 
+| easiest_route =
+}}
+
+'''Hazaran''', also '''Hazar''' or '''Hezar''' ({{langx|fa|کوه هزار}}), is a massif of the [[Central Iranian Plateau]], and an eastern outlier of the [[Zagros Mountains]]. Hazaran is located in [[Kerman province]], southeast [[Iran]]. With an elevation of 4,500 metres, it is the highest peak in Kerman province. The [[jebal Barez]] chain is a continuation to the south-east. The [[Halil River]] rises in the Bid Khan region. The massif is situated in the area encircled by the cities of [[Kerman]], [[Bardsir]], [[Sirjan]], [[Baft]], [[Jiroft]] and [[Bam, Iran|Bam]].
+
+Made chiefly of [[Eocene]] [[andesite]] and [[pyroclastic rock]]s,<ref>Geological Map of Iran, [[National Geoscience Database of Iran]], www.ngdir.ir</ref> Mount Hazar or Hazaran is situated in a central Iranian range, [[Sahand]]-[[Bazman]] volcanic range or belt, a mountain range which was formed mainly during Eocene [[volcanism]] and that stretches approximately from Sahand Volcano in the north-west of Iran to Bazman Volcano in the south-east of Iran.<ref>{{Cite journal |last1=Small |first1=Christopher |last2=Sousa |first2=Daniel |date=2023-01-18 |title=Spectral Characteristics of the Dynamic World Land Cover Classification |journal=Remote Sensing |volume=15 |issue=3 |pages=575 |doi=10.3390/rs15030575 |doi-access=free |bibcode=2023RemS...15..575S |issn=2072-4292}}</ref>
+
+== Major peaks ==
+* Kuh-e Hazaran (Kūh-e Hazār) 4500 m <ref>{{cite peakbagger |pid=10468 |name=Kūh-e Hazār, Iran|accessdate=2014-05-25}}</ref> {{coord|29|30|42|N|57|16|18|E|}}<ref name="peaklist"/>
+* Kuh Shah 4380 m {{coord|29|23|28|N|56|44|50|E|}}
+* Kuh-e Palvar 4229 m  {{coord|30|4|14|N|57|27|55|E|}}
+* Kuh-e Jupar 4150 m   {{coord|29|55|N|57|12|E|}}
+* Kuh-e Khabr 3856 m   {{coord|28|49|N|56|25|E|}}
+* Kuh-e Bidkhan 3424 m {{coord|29.604|N|56.547|E|}}
+
+==See also==
+* [[List of ultras of West Asia]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{cite peakbagger |rid=432 |name=Central Iranian Plateau}}
+
+[[Category:Landforms of Kerman province]]
+[[Category:Mountains of Kerman Province]]
+[[Category:Mountains of Iran]]
+[[Category:Ultra-prominent peaks of Asia]]
+[[Category:Central Iranian Range]]
+
+
+{{Kerman-geo-stub}}

@@ -1,0 +1,47 @@
+name: Build APK
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - name: Android SDK pieces
+        run: |
+          SDK=$ANDROID_HOME
+          yes | $SDK/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;36.0.0" >/dev/null
+          BT=$SDK/build-tools/36.0.0
+          echo "AAPT2=$BT/aapt2" >> $GITHUB_ENV
+          echo "LIB=$BT/lib" >> $GITHUB_ENV
+          echo "AJAR=$SDK/platforms/android-36/android.jar" >> $GITHUB_ENV
+          echo "JAVA_BIN=$JAVA_HOME/bin" >> $GITHUB_ENV
+      - name: Signing key
+        env:
+          KS_B64: ${{ secrets.SIGN_KS_B64 }}
+          KS_PASS: ${{ secrets.SIGN_PASS }}
+        run: |
+          mkdir -p $RUNNER_TEMP/sign
+          echo "$KS_B64" | base64 -d > $RUNNER_TEMP/sign/release.jks
+          printf '%s' "$KS_PASS" > $RUNNER_TEMP/sign/.pass
+          echo "SIGN_KS=$RUNNER_TEMP/sign/release.jks" >> $GITHUB_ENV
+          echo "SIGN_PASS=$RUNNER_TEMP/sign/.pass" >> $GITHUB_ENV
+      - name: Test and build
+        run: sh build.sh
+      - name: Clean key
+        if: always()
+        run: rm -rf $RUNNER_TEMP/sign
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radpa-apk
+          path: dist/*.apk
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "$GITHUB_REF_NAME" dist/*.apk --title "ردپا $GITHUB_REF_NAME" --notes "APK امضاشده، ساخته‌شده با GitHub Actions." || gh release upload "$GITHUB_REF_NAME" dist/*.apk --clobber

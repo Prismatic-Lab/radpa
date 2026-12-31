@@ -1,0 +1,38 @@
+{{Short description|Mountain peak in Alborz range in Iran}}
+{{Infobox mountain
+| name = Sialan
+| image = File:دشت دریاسر-1.jpg
+| image_caption = Daryasar, Mount Sialan
+| elevation_m = 4,250
+| elevation_ref = 
+| prominence_m = 
+| prominence_ref = 
+| pushpin_map = Iran
+| pushpin_relief=1
+| listing = 
+| location = Border of [[Mazandaran Province|Mazandaran]] and [[Qazvīn Province|Qazvin]], [[Iran]]
+| range = [[Alborz]]
+| coordinates = {{coord|36|30|42.6|N|50|41|55.2|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| type = 
+| age = 
+| last_eruption = 
+| first_ascent = 
+| easiest_route =
+}}
+'''Sialan''' ({{langx|fa|سیالان}}) is a mountain peak in [[Alborz]] range in [[Iran]].<ref>{{Cite journal |last=Jafari |first=Gholam Hassan |last2=Hazrati |first2=Nasrin |date=2020-07-10 |title=Late Quaternary glacier equilibrium line altitudes (ELA) in the mountains of Iran |url=https://doi.org/10.1007/s12517-020-05661-8 |journal=Arabian Journal of Geosciences |language=en |volume=13 |issue=14 |pages=625 |doi=10.1007/s12517-020-05661-8 |issn=1866-7538|url-access=subscription }}</ref> The peak is located at an altitude of {{convert|4250|m|ft}}, overlooking the valley of [[Do Hezar Rural District|Duhezar]] and Daryasar plain in [[Tonekabon county]] to the north, and the [[Alamut]] valley and [[Heniz]] in [[Qazvin County]] to the south.<ref name=":0">{{Cite web |last=Soltani |first=Zahra |date=2020-09-17 |title=All You Need to Know about Sialan Mountain |url=https://iranonadventure.com/all-you-need-to-know-about-sialan-mountain/ |access-date=2022-10-17 |website=Iran On Adventure |language=en-US}}</ref>
+
+{{Central Alborz}}
+
+== Climbing ==
+The level of difficulty is "walk-up" and the nearest village is Haniz to the south. There is also a hut at 3,270 m for hikers coming from the Southern valley (the direction of Haniz).<ref name=":0" />
+[[File:Sialan peak and hut.jpg|thumb|Mount Sialan: +36° 30' 42.6", +50° 41' 55.2", 4185 m and Sialan [[Shelter (building)|shelter]]: +36° 30' 21.10", +50° 40' 9.10", 3271 m]]
+
+== References ==
+{{reflist}}
+
+[[Category:Mountains of Iran]]
+[[Category:Mountaineering in Iran]]
+[[Category:Mountains of Mazandaran province]]
+[[Category:Landforms of Qazvin province]]
+[[Category:Four-thousanders of the Alborz]]
+[[Category:Tourist attractions in Mazandaran province]]

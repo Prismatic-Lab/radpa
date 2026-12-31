@@ -1,0 +1,40 @@
+{{Short description|Mountain in Iran}}
+{{Infobox mountain
+| name = Azad Kooh
+| other_name = {{native name|fa|آزادکوه}}
+| image = AzadKuh.jpg
+| image_caption = 
+| elevation_m = 4,355
+| elevation_ref = <ref>Scale 1:250,000, Amol, Iran, Sheet NJ 39-15, http://www.lib.utexas.edu/maps/jog/iran/txu-oclc-58750648-nj39-15.jpg</ref>
+| prominence_m = 757
+| listing = 
+| location = [[Mazandaran]], [[Iran]]
+| range = [[Alborz]]
+| pushpin_map = Iran
+| pushpin_relief=1
+| coordinates = {{coord|36|10|N|51|30|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| type = 
+| age = 
+| last_eruption = 
+| first_ascent = 
+| easiest_route = Kalaak-e Baalaa
+}}
+[[File:980618-Azadkooh HDR2-2.jpg|alt=Azad Kooh Summit|thumb|Azad Kooh Summit, [[Mazandaran Province|Mazandaran]], [[Iran]]|279x279px]]
+'''Azad Kooh''' ({{langx|fa|آزادکوه|4=Free Mountain}}) is one of the highest peaks in the central [[Alborz]] Range in [[Mazandaran]] province in northern [[Iran]].
+
+== Climbing Azad Kooh ==
+
+There are two routes for climbing this peak.
+
+== Gallery ==
+<gallery>
+File:980618-Azadkooh HDR2-2.jpg|Azad Kooh, [[Mazandaran Province|Mazandaran]], [[Iran]]
+File:IMG E9515-AzadkoohSummit.jpg|Azad Kooh, [[Mazandaran Province|Mazandaran]], Iran
+File:980618-KalakValley-IMG E9527.jpg|Kalak Valley, Azad kooh Mountain, [[Mazandaran Province|Mazandaran]], Iran
+File:980618-Azadkooh-IMG 7943-2-2.jpg|alt=Azadkooh Mountain|Kalak Valley, Azad kooh Mountain, [[Mazandaran Province|Mazandaran]], Iran
+</gallery>
+==References==
+{{reflist}}
+[[Category:Mountaineering in Iran]]
+[[Category:Mountains of Mazandaran province]]
+[[Category:Four-thousanders of the Alborz]]

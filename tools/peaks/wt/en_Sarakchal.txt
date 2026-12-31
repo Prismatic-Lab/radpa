@@ -1,0 +1,44 @@
+{{Short description|Mountain in the central Alborz, Iran}}
+{{Infobox mountain
+| name = Sarakchal
+| native_name = {{native name|fa|سرکچال}}
+| elevation_m = 4210
+| elevation_ref = <ref name=pv /><ref name=mk />
+| prominence_m = 314
+| prominence_ref = <ref name=pv />
+| pushpin_map = Iran
+| location = [[Tehran Province]], [[Iran]]
+| range = [[Kholeno]] massif, central [[Alborz]]
+| coordinates = {{coord|36.0284|51.5394|type:mountain_region:IR|display=inline,title}}
+| coordinates_ref = <ref name=pv />
+}}
+'''Sarakchal''' ({{langx|fa|سرکچال}}) is a mountain in the [[Kholeno]] massif of the central [[Alborz]], in [[Tehran Province]], [[Iran]], north of the village of [[Shemshak]]. One of the [[List of Iranian four-thousanders|Iranian four-thousanders]], it is a popular mountaineering destination near [[Tehran]].<ref name=pv /><ref name=mk />
+
+== Geography ==
+The mountain has three summits aligned along an east–west ridge: the main peak, Sarakchal I, at about {{convert|4210|m|ft}}, and two subsidiary western summits, Sarakchal II ({{convert|4152|m|ft}}) and Sarakchal III ({{convert|4124|m|ft}}), both also exceeding {{convert|4000|m|ft}}.<ref name=mk /> PeakVisor gives the main summit as {{convert|4194|m|ft}} with a [[topographic prominence]] of {{convert|314|m|ft}}.<ref name=pv /> To the west the ridge runs towards [[Koloon Bastak]], and to the east it connects over the Varzab pass towards [[Kholeno]] ({{convert|4375|m|ft}}), the highest point of Tehran Province.<ref name=mk />
+
+== Climbing ==
+The usual summer route follows the southern ridge from the Shemshak chairlift and the village of Sepidestan, passing the Lajni shelter ({{lang|fa|پناهگاه لجنی}}) at about {{convert|3540|m|ft}}; it is non-technical but long.<ref name=mk /> Several other routes exist, including a ridge traverse from Koloon Bastak and a winter line deliberately routed to avoid avalanche couloirs.<ref name=mk /><ref name=ai /> In winter the climb becomes a serious undertaking requiring ice axe, crampons and rope.<ref name=mk />
+
+In April 2020 a climber died on Sarakchal when a snow cornice broke during the descent of the ridge and he was carried down the steep north face by an avalanche; three companions survived.<ref name=isna /><ref name=eo />
+
+== Ecology ==
+Sarakchal lies within the Central Alborz Protected Area, a large protected zone of the central Alborz administered by the [[Department of Environment (Iran)|Department of Environment]].<ref name=pv />
+
+== See also ==
+* [[List of Iranian four-thousanders]]
+
+== References ==
+{{reflist|refs=
+<!-- <ref name=gn>{{cite web |title=Kūh-e Sarakchāl |url=https://www.geonames.org/11469307 |website=GeoNames |access-date=24 June 2026}}</ref> -->
+<ref name=pv>{{cite web |title=Sarakchal |url=https://peakvisor.com/peak/sarakchal.html |website=PeakVisor |access-date=24 June 2026}}</ref>
+<ref name=mk>{{cite web |script-title=fa:قله سرکچال |url=https://mojekooh.com/%D8%B3%D8%B1%DA%A9%DA%86%D8%A7%D9%84/ |website=Moj-e Kooh |language=fa |access-date=24 June 2026}}</ref>
+<ref name=ai>{{cite web |title=Mount Sarak Chal |url=https://www.adventureiran.com/mount-sarak-chal/ |website=Adventure Iran |language=en |access-date=24 June 2026}}</ref>
+<ref name=isna>{{cite news |script-title=fa:جزئیات فوت کوهنورد در ارتفاعات سرکچال |url=https://www.isna.ir/news/99020603974/ |work=[[Iranian Students News Agency]] |language=fa |date=2020 |access-date=24 June 2026}}</ref>
+<ref name=eo>{{cite news |script-title=fa:مرگ کوهنورد در ارتفاعات سرکچال |url=https://www.eghtesadonline.com/fa/news/434366/ |work=Eghtesad Online |language=fa |date=2020 |access-date=24 June 2026}}</ref>
+}}
+
+{{Authority control}}
+
+[[Category:Mountains of Tehran Province]]
+[[Category:Mountains of Iran]]

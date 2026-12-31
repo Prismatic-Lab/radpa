@@ -1,0 +1,40 @@
+{{Short description|Mountain in Māzandarān, Iran}}
+{{more citations needed|date=March 2014}}
+{{Infobox mountain
+| name                   = Mount Takht-e Suleyman
+| image                  = Takht-e-Soleiman summit.jpg
+| image_caption          = Takht-e-Soleiman summit
+| elevation_m            = 4,659
+| elevation_ref          = 
+| prominence_m           = 
+| prominence_ref         = 
+| listing                = 
+| location               = [[Mazandaran|Māzandarān]], [[Iran]]
+| range                  = [[Alborz]]
+| pushpin_map            = Iran
+| pushpin_relief         = 1
+| map_caption            = Location in Iran
+| pushpin_label_position = bottom
+| coordinates            = {{coord|36|23|27|N|50|57|37|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref        = 
+| type                   = 
+| age                    = 
+| last_eruption          = 
+| first_ascent           = 
+| easiest_route          = [[Hiking|Hike]]
+}}
+[[File:Mazandaran Elburz SoloPeak01.jpg|300px|right]]
+'''Takhte Soleyman''' or '''Takht-e Suleyman''' ({{langx|fa|تخت سلیمان}}) is a mountain in the [[Takht-e Suleyman Massif]], [[Alborz]] [[mountain range]], north of [[Iran]].<ref>{{cite web|url=http://www.summitpost.org/takhte-soleyman/150637 |title=Takhte Soleyman : Climbing, Hiking & Mountaineering |publisher=SummitPost |date= |accessdate=2014-03-13}}</ref> In Persian language, Takhte Soleyman means Solomon's Throne (seat). 
+
+In August 1931, the British explorer [[Freya Stark]] attempted to reach the summit of Takht-i-Suleiman, and documented her travels in 'The Valleys of the Assassins and other Persian Travels'.<ref>First published by John Murray (Publishers) Ltd 1936</ref>
+
+==See also==
+* [[List of Iranian four-thousanders]]
+
+==References==
+{{reflist}}
+
+{{DEFAULTSORT:Takht-e Suleyman}}
+[[Category:Mountains of Iran]]
+[[Category:Mountains of Mazandaran province]]
+[[Category:Mountaineering in Iran]]

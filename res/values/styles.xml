@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window-level fallbacks only; every on-screen colour comes from ui/T (four palettes). -->
+    <color name="basalt">#0F1418</color>
+    <color name="slate">#1A2228</color>
+    <color name="sand">#D9C9A3</color>
+    <color name="orange">#FF6A2B</color>
+    <color name="paper">#F1E8D4</color>
+    <color name="paper_card">#FAF4E6</color>
+    <color name="sepia">#6A4A1E</color>
+    <color name="burnt">#B3410E</color>
+    <style name="RadpaAnim" parent="@android:style/Animation.Activity">
+        <!-- RTL: going forward slides in from the left, going back slides out to the left -->
+        <item name="android:activityOpenEnterAnimation">@anim/radpa_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/radpa_hold</item>
+        <item name="android:activityCloseEnterAnimation">@anim/radpa_hold</item>
+        <item name="android:activityCloseExitAnimation">@anim/radpa_close_exit</item>
+    </style>
+    <style name="Radpa" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/basalt</item>
+        <item name="android:colorBackground">@color/basalt</item>
+        <item name="android:statusBarColor">@color/basalt</item>
+        <item name="android:navigationBarColor">#0B0F12</item>
+        <item name="android:colorPrimary">@color/slate</item>
+        <item name="android:colorPrimaryDark">@color/basalt</item>
+        <item name="android:colorAccent">@color/orange</item>
+        <item name="android:colorControlActivated">@color/orange</item>
+        <item name="android:colorControlNormal">@color/sand</item>
+        <item name="android:textColorPrimary">#EAE4D6</item>
+        <item name="android:textColorSecondary">#9AA5A3</item>
+        <item name="android:textColorHighlight">#4DFF6A2B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowAnimationStyle">@style/RadpaAnim</item>
+        <item name="android:alertDialogTheme">@android:style/Theme.Material.Dialog.Alert</item>
+    </style>
+    <style name="RadpaLight" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorBackground">@color/paper</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">#E8DDC5</item>
+        <item name="android:colorPrimary">@color/paper_card</item>
+        <item name="android:colorPrimaryDark">@color/paper</item>
+        <item name="android:colorAccent">@color/burnt</item>
+        <item name="android:colorControlActivated">@color/burnt</item>
+        <item name="android:colorControlNormal">@color/sepia</item>
+        <item name="android:textColorPrimary">#231E15</item>
+        <item name="android:textColorSecondary">#5A5141</item>
+        <item name="android:textColorHighlight">#4DB3410E</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowAnimationStyle">@style/RadpaAnim</item>
+        <item name="android:alertDialogTheme">@android:style/Theme.Material.Light.Dialog.Alert</item>
+    </style>
+</resources>

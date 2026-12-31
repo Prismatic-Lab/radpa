@@ -1,0 +1,39 @@
+{{Short description|Mountain in Iran}}
+{{Infobox mountain
+| name = Binalud
+| image = Binaalud0.jpg
+| image_caption = <small>Mt. Binalud view in winter from Bāghrud Road (south of the mountain).</small>
+| elevation_m = 3,220
+| elevation_ref = <ref name=otm>{{cite opentopomap|Mount Binalud|36.42639|58.84921|2023-04-21}}</ref>
+| prominence_m =
+| prominence_ref=
+| range = [[Binalud Mountains]]
+| parent_peak = 
+| listing = [[List of mountains in Iran|Mountains of Iran]]
+| country = Iran
+| subdivision1_type = Province
+| subdivision1 = [[Razavi Khorasan province|Razavi Khorasan]]
+| settlement_type = Cities
+| settlement = {{enum|[[Nishapur]]|[[Mashhad]]}}
+| pushpin_map = Iran
+| coordinates = {{coord|36|25|35|N|58|50|57|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref=
+| first_ascent = 
+| easiest_route =
+}}
+
+Mount '''Binālud''' ({{Langx|fa|بینالود}}) is a peak in [[Razavi Khorasan province]] in Iran. It is also known as the ''Roof of Khorasan''.{{citation_needed|date=April 2023}}
+
+== References ==
+{{reflist}}
+
+==External links==
+*[http://www.briancoad.com/Introduction/dashtekavirbasin.htm Introduction - Drainage Basins - Dasht-e Kavir]
+
+{{DEFAULTSORT:Binalud}}
+[[Category:Mountains of Razavi Khorasan Province]]
+[[Category:Nishapur]]
+[[Category:Stratovolcanoes of Iran]]
+[[Category:Mountains of Iran]]
+
+{{RazaviKhorasan-geo-stub}}

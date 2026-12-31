@@ -1,0 +1,64 @@
+{{Short description|Sub-range within the Zagros Mountains in Iran}}
+{{other uses|Dena (disambiguation)}}
+{{Infobox mountain
+|name=Mount Dena
+|image=Dena Mountain-Iran-Mar2012.JPG
+|image_caption=A view of Mount Dena from the north, from the road between [[Yasuj]] and [[Semirom]]
+|pushpin_map=Iran#Asia
+|elevation_m=4409
+|prominence_m=2604
+|language=[[Persian language|Persian]] and [[Luri language|Luri]]
+|coordinates={{Coord|30|57|N|51|26|E|display=inline,title}}
+|other_name={{lang|fa|دنا}}
+|length_km=80
+|width_km=15
+|highest=Qash-Mastan
+}}
+[[File:Iran-geographic map.svg|thumb|right|250px|Topography of Iran]]
+[[File:Dena1.jpg|thumb|250px|Dena Range as seen from South West]]
+
+'''Dena''' (in [[Luri language|Luri]] and {{langx|fa|دنا}}) is the name of a [[sub-range]] within the [[Zagros Mountains]], Iran. Mount Dena, with {{convert|90|km|mile|abbr=on}} length and {{convert|15|km|mile|abbr=on}} average width, is situated on the boundary of the [[Isfahan Province|Isfahan]], [[Kohgiluyeh and Boyer-Ahmad Province|Kohgiluyeh and Boyer-Ahmad]] and [[Chaharmahal and Bakhtiari Province]]s of [[Iran]].<ref>Microsoft Encarta World Atlas, 2001, Microsoft Corporation</ref>
+
+Mount Dena has more than 40 peaks higher than {{convert|4,000|m|ft|abbr=off}}. Annual precipitation in Mount Dena ranges from {{convert|600|to|1,800|mm|in|abbr=on}}.
+
+Geologically, Mount Dena is located in the [[Sanandaj]]-[[Sirjan]] geologic and structural zone of Iran and is mainly made of [[Cretaceous]] [[limestone]].<ref>Geological Map of Iran, [[National Geoscience Database of Iran]], www.ngdir.ir</ref>
+
+== Iran Aseman Airlines Flight 3704 Accident ==
+{{main|Iran Aseman Airlines Flight 3704}}
+On 18 February 2018, Iran Aseman Airlines Flight 3704, operating a scheduled domestic passenger flight, crashed into Mount Dena while en route from Tehran to Yasuj. The aircraft, an ATR 72-212, was carrying 60 passengers and 6 crew members; all on board perished in the accident. The crash occurred in foggy and mountainous terrain, posing challenges for rescue teams.<ref>{{Cite news|url=https://www.nbcnews.com/storyline/airplane-mode/iran-plane-crash-passenger-aircraft-carrying-65-people-goes-down-n849136|title=Passenger plane crashes in southern Iran, killing 66 on board|work=NBC News|access-date=2018-02-18|date=2018-02-18}}</ref><ref>{{cite web |title=Agonising wait for Iran crash relatives |url=https://www.bbc.com/news/world-middle-east-43108123 |website=BBC News |date=19 February 2018|access-date=19 February 2018}}</ref>
+
+The incident drew significant media attention and prompted discussions about aviation safety in Iran. Recovery efforts were hampered by severe weather conditions and the remote location of the crash site on the slopes of Mount Dena.
+
+== Gallery ==
+<gallery>
+Dena2.jpg|
+Dena3.jpg|
+Denaltgh6.jpg|
+Denaltgh4.jpg|
+Denaltgh5.jpg|
+Denaltgh9.jpg|
+dena1.jpg|
+2006-11-16 09-53-50 - Iran - - EK flight IKA-DXB.JPG|
+</gallery>
+== See also ==
+* [[List of Iranian four-thousanders]]
+* [[List of ultras of West Asia]]
+
+== References ==
+{{Reflist}}
+
+{{Protected Areas of Iran}}
+{{Biosphere Reserves of Iran}}
+
+[[Category:Mountains of Isfahan Province]]
+[[Category:Mountains of Kohgiluyeh and Boyer-Ahmad Province]]
+[[Category:Mountains of Chaharmahal and Bakhtiari Provinces]]
+[[Category:Biosphere reserves of Iran]]
+[[Category:Mountaineering in Iran]]
+[[Category:Zagros Mountains]]
+[[Category:Landforms of Kohgiluyeh and Boyer-Ahmad province]]
+[[Category:Landforms of Isfahan province]]
+[[Category:Landforms of Chaharmahal and Bakhtiari province]]
+[[Category:Tourist attractions in Kohgiluyeh and Boyer-Ahmad province]]
+[[Category:Mountains of Iran]]
+[[Category:Ultra-prominent peaks of Asia]]

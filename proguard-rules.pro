@@ -1,0 +1,8 @@
+-dontobfuscate
+-keepattributes SourceFile,LineNumberTable
+-keep class com.sivr.radpa.** extends android.app.Activity { <init>(); }
+-keep class com.sivr.radpa.** extends android.app.Service { <init>(); }
+-keep class com.sivr.radpa.** extends android.content.BroadcastReceiver { <init>(); }
+-keep class com.sivr.radpa.** extends android.content.ContentProvider { <init>(); }
+-keep class com.sivr.radpa.App { <init>(); }
+-dontwarn **

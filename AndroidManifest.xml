@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.sivr.radpa">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <!-- Phase 2: step counter fallback + Health Connect (Android 14+ framework) -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+    <uses-permission android:name="android.permission.health.READ_STEPS"/>
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_DISTANCE"/>
+    <uses-permission android:name="android.permission.health.WRITE_EXERCISE"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-feature android:name="android.hardware.sensor.compass" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false"/>
+    <uses-feature android:name="android.hardware.sensor.barometer" android:required="false"/>
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false"/>
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false"/>
+    <queries>
+        <intent><action android:name="android.media.action.IMAGE_CAPTURE"/></intent>
+        <intent><action android:name="android.intent.action.DIAL"/></intent>
+        <intent><action android:name="android.intent.action.SENDTO"/><data android:scheme="smsto"/></intent>
+        <package android:name="com.coloros.safecenter"/>
+        <package android:name="com.oplus.safecenter"/>
+    </queries>
+
+    <application android:name=".App" android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher"
+        android:theme="@style/Radpa" android:supportsRtl="true" android:allowBackup="true" android:hardwareAccelerated="true"
+        android:localeConfig="@xml/locales_config" android:enableOnBackInvokedCallback="false">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:label="ردپا: وارد کردن مسیر">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/gpx+xml"/>
+                <data android:mimeType="application/gpx"/>
+                <data android:mimeType="application/xml"/>
+                <data android:mimeType="text/xml"/>
+                <data android:mimeType="application/octet-stream"/>
+            </intent-filter>
+            <intent-filter android:label="ردپا: وارد کردن مسیر">
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/gpx+xml"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="text/xml"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".TripActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".Route3DActivity" android:exported="false" android:screenOrientation="unspecified"/>
+        <activity android:name=".CoordsActivity" android:exported="false"/>
+        <activity android:name=".SignalActivity" android:exported="false"/>
+        <activity android:name=".RegionsActivity" android:exported="false"/>
+        <activity android:name=".RoutesActivity" android:exported="false"/>
+        <activity android:name=".BatteryGuideActivity" android:exported="false"/>
+        <activity android:name=".AlarmActivity" android:exported="false" android:showWhenLocked="true" android:turnScreenOn="true"
+            android:launchMode="singleInstance" android:excludeFromRecents="true"/>
+
+        <activity android:name=".StatsActivity" android:exported="false"/>
+        <activity android:name=".ChecklistsActivity" android:exported="false"/>
+        <activity android:name=".ChecklistActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".CompassActivity" android:exported="false" android:screenOrientation="portrait"/>
+        <activity android:name=".AltimeterActivity" android:exported="false"/>
+        <activity android:name=".SunActivity" android:exported="false"/>
+        <activity android:name=".WaypointsActivity" android:exported="false"/>
+        <activity android:name=".WeatherActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".HealthActivity" android:exported="false"/>
+        <activity android:name=".FallAlertActivity" android:exported="false" android:showWhenLocked="true" android:turnScreenOn="true"
+            android:launchMode="singleInstance" android:excludeFromRecents="true" android:screenOrientation="portrait"/>
+        <!-- Phase 3 -->
+        <activity android:name=".PeaksActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".PeakActivity" android:exported="false"/>
+        <activity android:name=".TrainingActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".BudgetActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".BackupActivity" android:exported="false"/>
+        <activity android:name=".OnboardingActivity" android:exported="false" android:screenOrientation="unspecified"/>
+        <activity android:name=".AboutActivity" android:exported="false"/>
+        <!-- Health Connect privacy-policy / rationale screen: Android 13- (Jetpack HC app) and Android 14+ (framework) -->
+        <activity android:name=".HealthRationaleActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:name=".ViewPermissionUsageActivity" android:exported="true" android:targetActivity=".HealthRationaleActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+
+        <service android:name=".RecordService" android:exported="false" android:foregroundServiceType="location"/>
+        <service android:name=".map.DownloadService" android:exported="false" android:foregroundServiceType="dataSync"/>
+
+        <receiver android:name=".ReturnAlarm$Receiver" android:exported="false"/>
+        <receiver android:name=".Sms$Status" android:exported="false"/>
+        <receiver android:name=".FallMonitor$Receiver" android:exported="false"/>
+        <receiver android:name=".Reminders$Receiver" android:exported="false"/>
+        <receiver android:name=".ReturnAlarm$Boot" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:name=".Provider" android:authorities="com.sivr.radpa.files" android:exported="false" android:grantUriPermissions="true"/>
+    </application>
+</manifest>

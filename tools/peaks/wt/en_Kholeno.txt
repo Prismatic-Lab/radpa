@@ -1,0 +1,35 @@
+{{Short description|Mountain in Iran}}
+{{Infobox mountain
+| name = Kholeno
+| image = 
+| image_caption = 
+| elevation_m = 4375
+| elevation_ref = 
+| prominence_m = 
+| prominence_ref = 
+| pushpin_map = Iran
+| pushpin_relief=1
+| map_caption = Location in Iran
+| pushpin_label_position = bottom
+| listing = 
+| location = [[Tehran]], [[Iran]]
+| range = [[Alborz]]
+| coordinates = {{coord|36|3|53|N|51|33|7|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref = 
+| type = 
+| age = 
+| last_eruption = 
+| first_ascent = 
+| easiest_route = South face via [[Lalan, Tehran]] village
+}}
+[[File:Kholeno-11998251Master.jpg|alt=Kholeno region and summits|thumb|292x292px|Kholeno ridge, [[Tehran province]], Iran]]'''Kholeno''' ({{langx|fa|خلنو}}) is a [[mountain]] in Iran in Kholeno/Azadkouh [[massif]] in central [[Alborz]] Range located in [[Tehran]] province near the border of [[Mazandaran]] Province. The most commonly used trail to the Kholeno summit is on the mountain's southern slopes, starting from [[Lalan, Tehran|Lalan]].<ref>{{Cite web|url=https://www.google.com/maps?q=lalan&hl=en&ll=35.993702,51.577463&spn=0.020312,0.042272&sll=35.985785,51.586819&sspn=0.020314,0.042272&t=p&hnear=Lalan,+Tehran,+Iran&z=15|title=Google Maps}}</ref> This route, however, is susceptible to avalanche risk during the winter.
+
+Kholeno has two summits of which the tallest (4,375 m) is located north of the slightly shorter one (4,348 m).<ref>{{cite web | title=Kholeno| work=Summitpost.org | url=http://www.summitpost.org/parent/150588/kholeno.html| accessdate=September 17, 2006 }}</ref>
+
+==References==
+{{reflist}}
+
+[[Category:Mountains of Tehran Province]]
+[[Category:Landforms of Tehran province]]
+[[Category:Four-thousanders of the Alborz]]
+[[Category:Mountains of Iran]]

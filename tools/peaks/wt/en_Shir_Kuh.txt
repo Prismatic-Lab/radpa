@@ -1,0 +1,56 @@
+{{Short description|Mountain in Yazd province, Iran}}
+{{other places}}
+{{Infobox mountain
+| name = Shir Kuh<br/>{{lang|fa|شیرکوه}}
+| image = Shir_Kuh_nights_-_panoramio.jpg
+| elevation_m = 4055
+| elevation_ref = <ref name="peaklist">{{cite web|url=http://www.peaklist.org/WWlists/ultras/iran.html|title=Iran: 54 Mountain Summits with Prominence of 1,500 meters or greater|publisher=Peaklist.org|accessdate=2012-04-29}}</ref>
+| prominence_m = 2271
+| prominence_ref = <ref name="peaklist"/>
+| listing = [[Ultra prominent peak|Ultra]]
+| translation = The lion mountain
+| language = [[Persian language|Persian]]
+| location = [[Yazd province]], Iran
+| range = Central Iranian ranges
+| pushpin_map = Iran
+| pushpin_relief=1
+| map_caption = Location in Iran
+| map_size = 250
+| coordinates = {{coord|31|36|21|N|54|04|06|E|type:mountain_region:IR_scale:100000|format=dms|display=inline,title}}
+| coordinates_ref = <ref name="peaklist"/>
+| range_coordinates = 
+| type = 
+| age = 
+| first_ascent = 
+| easiest_route =
+}}
+
+'''Shir Kuh''' or '''Shirkuh''' ({{langx|fa|شیرکوه}}) is a high peak ({{cvt|4055|m|disp=or}}) in central [[Iran]] about {{cvt|40|km}} south-west of the city of [[Yazd]] in [[Yazd province]].<ref>Microsoft Encarta World Atlas, 2001, Microsoft Corporation</ref>
+
+==Geology==
+Geologically, Shir Kuh is made chiefly of [[Jurassic]] [[granite]] surrounded by [[Cretaceous]] rocks.<ref>Geological Map of Iran, [[National Geoscience Database of Iran]], www.ngdir.ir</ref> It is located almost in the vicinity of the [[Sahand]]-[[Bazman]] volcanic arc, a volcanic arc that was formed during the [[Tertiary period|Tertiary]] and mainly in the [[Eocene]] volcanism. Shir Kuh consists mainly of intrusive rocks (Jurassic granite) that were made in the Late [[Cimmerian Orogeny]] in the [[Late Jurassic]]. This mountain is located in the [[Sanandaj]]-[[Sirjan]] geological and structural zone. Sanadaj-Sirjan was subjected to [[magmatism]] and [[metamorphism]] in the [[Paleozoic]] and [[Mesozoic]].
+
+==Climate==
+Having a high elevation, Shir Kuh and its neighbourhood have a cold mountain climate although the region is placed in a location that is surrounded by a hot semi-desert climate.
+
+== See also ==
+* [[List of ultras of West Asia]]
+
+== References ==
+{{Reflist}}
+
+==External links==
+*[http://pluspersia.com/tour/mount-shirkuh-tour/ Shirkuh Tour]
+* [http://www.fravahr.org/spip.php?article37 History Excerpts] 
+* [http://destinationiran.com/pictures/mountains_02.jpg Photo]
+* [http://www.peakbagger.com/peak.aspx?pid=13220 "Shir Kuh, Iran" on Peakbagger]
+* [http://www.mountain-forecast.com/peaks/Shir-Kuh/forecasts/4069 Shir Kuh weather on Mountain-Forecast]
+
+[[Category:Mountains of Iran]]
+[[Category:Landforms of Yazd province]]
+[[Category:Mountains of Yazd Province]]
+[[Category:Ultra-prominent peaks of Asia]]
+[[Category:Central Iranian Range]]
+
+
+{{yazd-geo-stub}}

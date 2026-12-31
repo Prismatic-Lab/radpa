@@ -1,0 +1,118 @@
+{{Short description|Ultra-prominent ridge-shape mountain in Iran, Zagros mountain range}}
+{{Infobox mountain
+| name = Oshtorankuh
+| other_name = 
+| image = Oshtoran Kooh.jpg
+| image_size = 
+| image_upright = 
+| image_alt = 
+| image_caption = View of Oshtorankuh
+| pushpin_map = Iran
+| mapframe = yes
+| highest = 
+| highest_location = 
+| elevation_m = 4050
+| elevation_ft = 
+| elevation_ref = 
+| elevation_system = 
+| prominence = 
+| prominence_m = 
+| prominence_ft = 
+| prominence_ref = 
+| parent_peak = 
+| isolation = 
+| isolation_km = 
+| isolation_mi = 
+| isolation_parent = 
+| isolation_ref = 
+| listing = 
+| coordinates = {{coord|33|20|25|N|49|18|16|E|region:IR-LOR_type:mountain|display=inline,title}}
+| coordinates_ref = 
+| length = 
+| length_km = 
+| length_mi = 
+| length_orientation = 
+| length_ref = 
+| width = 
+| width_km = 
+| width_mi = 
+| width_orientation = 
+| width_ref = 
+| area = 
+| area_km2 = 
+| area_mi2 = 
+| area_ref = 
+| volume = 
+| volume_km3 = 
+| volume_mi3 = 
+| volume_ref = 
+| etymology = "Mountain of camels"
+| nickname = 
+| native_name = {{lang|fa|اشترانکوه}}
+| native_name_lang = fa
+| translation = 
+| pronunciation = 
+| authority = 
+| location = Azna, {{lang|fa|لرستان}} province, Iran
+| country_type = Country
+| country = [[Iran]]
+| state_type = Province
+| state = [[Lorestan province|Lorestan]]
+| region_type = 
+| region = 
+| district_type = 
+| district = 
+| part_type = 
+| part = 
+| settlement_type = 
+| settlement = 
+| range_coordinates = 
+| range_coordinates_ref = 
+| range = [[Zagros Mountains]]
+| borders_on = 
+| grid_ref_UK = 
+| grid_ref_UK_ref = 
+| grid_ref_Ireland = 
+| grid_ref_Ireland_ref = 
+| topo_maker = 
+| topo_map = 
+| biome = 
+| formed_by = 
+| orogeny = 
+| age = 
+| type = 
+| geology = Jurassic-Cretaceous dolomitic limestone
+| volcanic_zone = 
+| volcanic_arc = 
+| volcanic_belt = 
+| volcanic_field = 
+| volcanic_arc/belt = 
+| last_eruption = 
+| first_ascent = 
+| easiest_route = Hiking
+| normal_route = 
+| access = 
+| embedded = 
+| module =
+}}
+'''Oshtorankuh''' ({{langx|fa| اشترانکوه}}) is a mountain located in city of [[Azna, Lorestan|Azna]], in [[Lorestan]] province of western [[Iran]].
+
+Oshtorankuh means “mountain of camels” in [[Persian language|Persian]] and is made of two words, “oshtoran” which is the plural form of ”oshtor” or “shotor” meaning “camel” with the plural suffix “an” and “kuh” that means “mountain”. So because of its eight high peaks of more than 4000 metres that look like a caravan of camels, this mountain is called “Oshtorkuh” or “Oshtorankuh”.
+
+Situated in the [[Lorestan]] geologic and structural zone of Iran, the Oshtorankuh is mainly made of [[Jurassic]]-[[Cretaceous]] dolomitic [[limestone]].<ref>Geological Map of Iran, [[National Geoscience Database of Iran]], www.ngdir.ir</ref> Being a high [[mountain]] with snow-covered peaks and glacial valleys, the Oshtorankuh has a cold mountain climate with cold winters and cool summers.
+
+Mountain pistachio, rhubarb, goat's thorn and wild plants are among the various forms of the mountain's vegetation. Animals include brown bears, foxes, grey wolves, boars, hyenas, squirrels, wild cats and mountain goats. Eagles, quails, and owls are among different birds found in the vicinity of this mountain. [[Gahar Lake]] is within this protected region. The [[Dez Dam]] starts in the Zagros mountains near the Oshtorankuh.
+
+==See also==
+* [[List of ultras of West Asia]]
+
+==References==
+{{Reflist}}
+
+[[Category:Mountains of Iran]]
+[[Category:Mountaineering in Iran]]
+[[Category:Zagros Mountains]]
+[[Category:Landforms of Lorestan province]]
+[[Category:Four-thousanders of the Zagros]]
+[[Category:Mountains of Lorestan Province]]
+[[Category:Ultra-prominent peaks of Asia]]

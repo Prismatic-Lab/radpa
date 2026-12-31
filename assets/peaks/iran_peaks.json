@@ -1,0 +1,1391 @@
+{
+ "version": 1,
+ "checked": "2026-12-17",
+ "license": "Data: OpenStreetMap contributors (ODbL); text facts from Wikipedia (CC BY-SA); Damavand camps: damavandmt.blogspot.com",
+ "disclaimer": "اطلاعات راهنماست؛ قبل از برنامه از منابع محلی و هلال احمر بپرسید",
+ "peaks": [
+  {
+   "id": 1,
+   "key": "damavand",
+   "fa": "دماوند",
+   "en": "Mount Damavand",
+   "ele": 5610,
+   "eleMin": 5609,
+   "eleMax": 5671,
+   "eleSources": {
+    "en.wikipedia": 5610,
+    "OSM": 5609,
+    "fa.wikipedia": 5671
+   },
+   "eleAgree": 2,
+   "province": "مازندران",
+   "range": "البرز مرکزی",
+   "lat": 35.954365,
+   "lon": 52.110342,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 147,
+   "routes": [
+    {
+     "name": "جبههٔ جنوبی (رایج‌ترین)",
+     "start": "دوراهی جادهٔ پلور–رینه ← مسجد ← گوسفندسرا",
+     "grade": "آسان‌ترین جبهه؛ پاکوب واضح، بدون درگیری با سنگ (فنی نیست اما ارتفاع بسیار زیاد)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF"
+    },
+    {
+     "name": "جبههٔ شمالی",
+     "start": "روستای ناندل",
+     "grade": "سخت‌ترین جبهه؛ بین یخچال‌های سیوله و دوبی‌سل",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF"
+    },
+    {
+     "name": "جبههٔ شمال‌شرقی",
+     "start": "روستای حاجی‌دلا ← گوسفندسرا ← دشت چمن",
+     "grade": "طولانی‌ترین مسیر؛ معمولاً دو روزه با شب‌مانی در تخت فریدون",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF"
+    },
+    {
+     "name": "جبههٔ غربی",
+     "start": "پارکینگ ~۳۴۰۰ متر",
+     "up": "حدود ۳ ساعت تا پناهگاه سیمرغ",
+     "grade": "شیب انتهای مسیر نسبتاً زیاد",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "کمپ روستای پلور",
+     "ele": 2270,
+     "lat": 35.8465,
+     "lon": 52.0605,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html"
+    },
+    {
+     "name": "مسجد صاحب‌الزمان (یال جنوبی)",
+     "ele": 3000,
+     "src": "https://fa.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF"
+    },
+    {
+     "name": "پناهگاه گوسفندسرا",
+     "ele": 3025,
+     "lat": 35.902,
+     "lon": 52.1094,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html"
+    },
+    {
+     "name": "جان‌پناه بارگاه سوم (قدیم)",
+     "ele": 4210,
+     "lat": 35.9305,
+     "lon": 52.1085,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html",
+     "note": "ویکی‌پدیای فارسی: ۴۲۰۰ م"
+    },
+    {
+     "name": "پناهگاه بارگاه سوم (جدید)",
+     "ele": 4245,
+     "lat": 35.9316,
+     "lon": 52.1093,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html",
+     "note": "OSM: ۴۲۴۰ م؛ ویکی‌پدیای انگلیسی: ۴۲۲۰ م"
+    },
+    {
+     "name": "پناهگاه سیمرغ (جبههٔ غربی)",
+     "ele": 4200,
+     "lat": 35.9564,
+     "lon": 52.0825,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html",
+     "note": "آب دارد (ویکی‌پدیای فارسی)"
+    },
+    {
+     "name": "جان‌پناه تخت فریدون (شمال‌شرقی)",
+     "ele": 4380,
+     "lat": 35.9665,
+     "lon": 52.1341,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html"
+    },
+    {
+     "name": "جان‌پناه ۴۰۰۰ (شمالی)",
+     "ele": 3996,
+     "lat": 35.9782,
+     "lon": 52.1112,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html"
+    },
+    {
+     "name": "جان‌پناه ۵۰۰۰ (شمالی)",
+     "ele": 4624,
+     "lat": 35.9681,
+     "lon": 52.1147,
+     "src": "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html",
+     "note": "با نام «۵۰۰۰» شناخته می‌شود ولی حدود ۴۶۰۰ متر است"
+    }
+   ],
+   "season": null,
+   "hazards": "باد شدید (گاهی بیش از ۱۵۰ کیلومتر بر ساعت در ارتفاعات)، سرما، ارتفاع‌زدگی؛ همهٔ جبهه‌ها در ارتفاع بالای ۴۰۰۰ متر هستند.",
+   "notes": "ارتفاع در منابع متفاوت است: ۵۶۰۹–۵۶۱۰ (OSM، ویکی‌پدیای انگلیسی) و ۵۶۷۱ متر (عدد قدیمی رایج، ویکی‌پدیای فارسی).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Damavand",
+    "https://fa.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF",
+    "https://damavandmt.blogspot.com/2024/08/Damavand-camps.html"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 2,
+   "key": "alamkuh",
+   "fa": "علم‌کوه",
+   "en": "Alam-Kuh",
+   "ele": 4826,
+   "eleMin": 4826,
+   "eleMax": 4850,
+   "eleSources": {
+    "OSM (سازمان نقشه‌برداری)": 4826,
+    "en.wikipedia متن": 4828,
+    "en.wikipedia جعبه": 4850
+   },
+   "eleAgree": 2,
+   "province": "مازندران",
+   "range": "البرز مرکزی (تخت سلیمان)",
+   "lat": 36.375224,
+   "lon": 50.961011,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 71,
+   "routes": [
+    {
+     "name": "جبههٔ جنوبی",
+     "start": "رودبارک ← ونداربن ← تنگ گلو ← حصارچال",
+     "grade": "ساده‌ترین مسیر؛ معمولاً با شب‌مانی در دشت حصارچال",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87"
+    },
+    {
+     "name": "جبههٔ شمالی (گردنهٔ سیاه‌سنگ)",
+     "start": "رودبارک ← ونداربن ← پناهگاه سرچال ← علم‌چال",
+     "grade": "از سخت‌ترین مسیرهای کوهپیمایی ایران؛ معمولاً با شب‌مانی در سرچال",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87"
+    },
+    {
+     "name": "گردهٔ آلمان‌ها",
+     "start": "رودبارک ← سرچال ← علم‌چال",
+     "grade": "کوتاه‌تر ولی نیازمند ابزار فنی",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87"
+    },
+    {
+     "name": "دیوارهٔ شمالی",
+     "start": "رودبارک ← سرچال ← علم‌چال",
+     "grade": "دیواره‌نوردی فنی (دیوارهٔ گرانیتی ۵۵۰–۸۰۰ متری)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "پناهگاه سرچال",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87"
+    },
+    {
+     "name": "دشت حصارچال (محل کمپ)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87"
+    }
+   ],
+   "season": null,
+   "hazards": "ریزش سنگ (پس از زلزلهٔ ۲۰۰۴ کابل‌ها آسیب دید و منطقه چند ماه بسته شد)، یخچال و برف دائمی.",
+   "notes": "ارتفاع در منابع ۴۸۲۶ تا ۴۸۵۰ متر ذکر شده است.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alam-Kuh",
+    "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%85%E2%80%8C%DA%A9%D9%88%D9%87",
+    "https://www.openstreetmap.org/node/692947979"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 3,
+   "key": "sabalan",
+   "fa": "سبلان",
+   "en": "Sabalan",
+   "ele": 4811,
+   "eleMin": 4811,
+   "eleMax": 4811,
+   "eleSources": {
+    "en.wikipedia": 4811,
+    "fa.wikipedia": 4811,
+    "OSM": 4811
+   },
+   "eleAgree": 3,
+   "province": "اردبیل",
+   "range": "آذربایجان (آتشفشانی)",
+   "lat": 38.267158,
+   "lon": 47.836932,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 24,
+   "routes": [
+    {
+     "name": "شمال‌شرقی (رایج)",
+     "start": "آبگرم شابیل (جنوب لاهرود، جادهٔ اردبیل–مشگین‌شهر) ← پناهگاه ← یال شرقی",
+     "up": "از پناهگاه: صبح تا ظهر (چند ساعت)",
+     "grade": "ساده؛ پاکوب و پرچم‌های راهنما (اسکرمبل درجهٔ ۲)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A8%D9%84%D8%A7%D9%86"
+    },
+    {
+     "name": "غربی",
+     "start": "دریاچهٔ قره‌گل ← هره‌چال ← یخچال هره ← جان‌پناه غربی",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A8%D9%84%D8%A7%D9%86"
+    },
+    {
+     "name": "جنوبی",
+     "start": "جنوب قله، پایان روی یال شرقی",
+     "grade": "سخت‌ترین مسیر؛ تخته‌سنگ‌های بزرگ، بدون جان‌پناه",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A8%D9%84%D8%A7%D9%86"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "پناهگاه سبلان (یال شرقی)",
+     "ele": 3600,
+     "src": "https://en.wikipedia.org/wiki/Sabalan"
+    }
+   ],
+   "season": "اواخر خرداد تا اواخر مرداد (late June – mid August)",
+   "hazards": "سرمای شدید و برف در زمستان؛ گزارش‌های گم‌شدن کوهنوردان در زمستان (هلال احمر اردبیل).",
+   "notes": "یک تا دو روز هم‌هوایی در اردبیل یا تهران توصیه شده است. دریاچهٔ قله جز حدود چهار هفته در تابستان یخ‌زده است.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sabalan",
+    "https://fa.wikipedia.org/wiki/%D8%B3%D8%A8%D9%84%D8%A7%D9%86",
+    "https://www.openstreetmap.org/node/3278082076"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 4,
+   "key": "takht",
+   "fa": "تخت سلیمان",
+   "en": "Mount Takht-e Suleyman",
+   "ele": 4659,
+   "eleMin": 4659,
+   "eleMax": 4665,
+   "eleSources": {
+    "en.wikipedia": 4659,
+    "OSM": 4665
+   },
+   "eleAgree": 2,
+   "province": "مازندران",
+   "range": "البرز مرکزی (تخت سلیمان)",
+   "lat": 36.39065,
+   "lon": 50.95923,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 96,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Takht-e_Suleyman",
+    "https://www.openstreetmap.org/node/6673877715"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 5,
+   "key": "dena",
+   "fa": "دنا (قاش‌مستان)",
+   "en": "Dena",
+   "ele": 4409,
+   "eleMin": 4409,
+   "eleMax": 4459,
+   "eleSources": {
+    "en.wikipedia": 4409,
+    "OSM": 4413,
+    "fa.wikipedia (قاش مستان)": 4459
+   },
+   "eleAgree": 2,
+   "province": "کهگیلویه و بویراحمد",
+   "range": "زاگرس",
+   "lat": 30.951176,
+   "lon": 51.435918,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 279,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "رشته‌کوهی حدود ۹۰ کیلومتری با ده‌ها قلهٔ بالای ۴۰۰۰ متر؛ ویکی‌پدیای فارسی بلندترین قله (قاش مستان/بیژن ۳) را ۴۴۵۹ متر نوشته است.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dena",
+    "https://fa.wikipedia.org/wiki/%D8%AF%D9%86%D8%A7",
+    "https://www.openstreetmap.org/node/860876538"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 6,
+   "key": "kholeno",
+   "fa": "خلنو",
+   "en": "Kholeno",
+   "ele": 4375,
+   "eleMin": 4369,
+   "eleMax": 4375,
+   "eleSources": {
+    "en.wikipedia": 4375,
+    "fa.wikipedia": 4375,
+    "OSM": 4369
+   },
+   "eleAgree": 3,
+   "province": "تهران",
+   "range": "البرز مرکزی",
+   "lat": 36.064701,
+   "lon": 51.551769,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 16,
+   "routes": [
+    {
+     "name": "جبههٔ جنوبی (رایج)",
+     "start": "تنگه‌ای در شمال روستای لالان",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AE%D9%84%D9%86%D9%88"
+    },
+    {
+     "name": "از سرکچال و گردنهٔ ورزا",
+     "start": "شمشک",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AE%D9%84%D9%86%D9%88"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": "مسیر جنوبی در زمستان در معرض بهمن است.",
+   "notes": "بلندترین نقطهٔ استان تهران.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kholeno",
+    "https://fa.wikipedia.org/wiki/%D8%AE%D9%84%D9%86%D9%88",
+    "https://www.openstreetmap.org/node/3337995119"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 7,
+   "key": "azadkuh",
+   "fa": "آزادکوه",
+   "en": "Azad Kuh",
+   "ele": 4355,
+   "eleMin": 4355,
+   "eleMax": 4366,
+   "eleSources": {
+    "en.wikipedia": 4355,
+    "fa.wikipedia": 4355,
+    "OSM": 4366
+   },
+   "eleAgree": 3,
+   "province": "مازندران",
+   "range": "البرز مرکزی",
+   "lat": 36.169258,
+   "lon": 51.502834,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 384,
+   "routes": [
+    {
+     "name": "شمال‌شرق (رایج و نزدیک‌ترین)",
+     "start": "روستای کلاک بالا ← گردنهٔ چورن",
+     "up": "در تابستان ۱ تا ۲ روز",
+     "grade": "در تابستان بدون نیاز به وسایل فنی",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B2%D8%A7%D8%AF%DA%A9%D9%88%D9%87"
+    },
+    {
+     "name": "جنوب‌غرب (طولانی‌ترین)",
+     "start": "روستای وارنگه‌رود ← درهٔ شیرکمر ← دشت سوتک ← گردنهٔ چورن",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B2%D8%A7%D8%AF%DA%A9%D9%88%D9%87"
+    },
+    {
+     "name": "شمالی",
+     "start": "روستای نسن ← دشت کمانکوه ← گردنهٔ چورن",
+     "up": "حدود ۲ روز",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B2%D8%A7%D8%AF%DA%A9%D9%88%D9%87"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": "هیچ پناهگاهی در مسیرها نیست (چادر لازم است)؛ خطر بهمن در زمستان.",
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Azad_Kooh",
+    "https://fa.wikipedia.org/wiki/%D8%A2%D8%B2%D8%A7%D8%AF%DA%A9%D9%88%D9%87",
+    "https://www.openstreetmap.org/node/3094920558"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 8,
+   "key": "hezar",
+   "fa": "هزار",
+   "en": "Kuh-e Hezar",
+   "ele": 4501,
+   "eleMin": 4500,
+   "eleMax": 4501,
+   "eleSources": {
+    "en.wikipedia": 4500,
+    "fa.wikipedia": 4501,
+    "OSM": 4501
+   },
+   "eleAgree": 3,
+   "province": "کرمان",
+   "range": "کوهستان‌های مرکزی ایران",
+   "lat": 29.51172,
+   "lon": 57.271083,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 57,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "روستای باب‌زنگی (۳۳۰۹ متر) روی این کوهستان مرتفع‌ترین سکونتگاه ایران ذکر شده است.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hazaran",
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D9%87%D8%B2%D8%A7%D8%B1",
+    "https://www.openstreetmap.org/node/5800665182"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 9,
+   "key": "zardkuh",
+   "fa": "زردکوه",
+   "en": "Zard-Kuh",
+   "ele": 4221,
+   "eleMin": 4213,
+   "eleMax": 4221,
+   "eleSources": {
+    "en.wikipedia": 4221,
+    "fa.wikipedia": 4221,
+    "OSM": 4213
+   },
+   "eleAgree": 3,
+   "province": "چهارمحال و بختیاری",
+   "range": "زاگرس",
+   "lat": 32.364581,
+   "lon": 50.077349,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 21,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "منابع در ارتفاع زردکوه اختلاف زیادی دارند (یادداشت ویکی‌پدیا).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zard-Kuh",
+    "https://fa.wikipedia.org/wiki/%D8%B2%D8%B1%D8%AF%DA%A9%D9%88%D9%87",
+    "https://www.openstreetmap.org/node/1895577280"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 10,
+   "key": "shahalborz",
+   "fa": "شاه‌البرز",
+   "en": "Shah Alborz",
+   "ele": 4170,
+   "eleMin": 4139,
+   "eleMax": 4200,
+   "eleSources": {
+    "en.wikipedia": 4200,
+    "fa.wikipedia": 4170,
+    "OSM": 4139
+   },
+   "eleAgree": 1,
+   "province": "البرز / قزوین",
+   "range": "البرز مرکزی",
+   "lat": 36.314428,
+   "lon": 50.752911,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 49,
+   "routes": [
+    {
+     "name": "یال جنوبی (رایج)",
+     "start": "طالقان، روستای حسنجون",
+     "grade": "«پیاده‌روی» (walk-up)",
+     "src": "https://en.wikipedia.org/wiki/Shah_Alborz"
+    },
+    {
+     "name": "دهلیز شمالی",
+     "start": "الموت، گرمارود",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87_%D8%A7%D9%84%D8%A8%D8%B1%D8%B2"
+    },
+    {
+     "name": "سی‌چشمه",
+     "start": "طالقان، روستای هرنج",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87_%D8%A7%D9%84%D8%A8%D8%B1%D8%B2"
+    }
+   ],
+   "shelters": [],
+   "season": "اسفند تا شهریور (March–September، به نقل ویکی‌پدیای انگلیسی)",
+   "hazards": null,
+   "notes": "ارتفاع در منابع ۴۱۳۹ تا ۴۲۰۰ متر.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shah_Alborz",
+    "https://fa.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87_%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
+    "https://www.openstreetmap.org/node/6665992020"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 11,
+   "key": "sialan",
+   "fa": "سیالان",
+   "en": "Sialan",
+   "ele": 4250,
+   "eleMin": 4176,
+   "eleMax": 4250,
+   "eleSources": {
+    "en.wikipedia": 4250,
+    "fa.wikipedia": 4250,
+    "OSM": 4176
+   },
+   "eleAgree": 2,
+   "province": "مازندران / قزوین",
+   "range": "البرز مرکزی",
+   "lat": 36.511723,
+   "lon": 50.698609,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 13,
+   "routes": [
+    {
+     "name": "جنوبی",
+     "start": "روستای هنیز (~۲۲۰۰ م) ← چشمه تونل برفی ← جان‌پناه سیالان ← گردنه",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A7%D9%84%D8%A7%D9%86"
+    },
+    {
+     "name": "شمالی",
+     "start": "روستای عسل‌محله (~۱۳۰۰ م) ← دشت دریاسر ← جان‌پناه یادبود ← گوسفندسرای ونی",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A7%D9%84%D8%A7%D9%86"
+    },
+    {
+     "name": "خط‌الرأس",
+     "start": "از قلهٔ خشچال و کندیکان",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A7%D9%84%D8%A7%D9%86"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "جان‌پناه سیالان (مسیر جنوبی)",
+     "ele": 3250,
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A7%D9%84%D8%A7%D9%86"
+    },
+    {
+     "name": "جان‌پناه یادبود (مسیر شمالی)",
+     "ele": 1900,
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A7%D9%84%D8%A7%D9%86"
+    }
+   ],
+   "season": null,
+   "hazards": null,
+   "notes": "OSM ارتفاع را ۴۱۷۶ متر ثبت کرده است.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sialan",
+    "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A7%D9%84%D8%A7%D9%86",
+    "https://www.openstreetmap.org/node/3208151124"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 12,
+   "key": "sarakchal",
+   "fa": "سرکچال",
+   "en": "Sarakchal",
+   "ele": 4210,
+   "eleMin": 4194,
+   "eleMax": 4210,
+   "eleSources": {
+    "en.wikipedia": 4210,
+    "fa.wikipedia": 4210,
+    "OSM": 4194
+   },
+   "eleAgree": 2,
+   "province": "تهران",
+   "range": "البرز مرکزی (خلنو)",
+   "lat": 36.028523,
+   "lon": 51.539578,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 21,
+   "routes": [
+    {
+     "name": "یال جنوبی (تابستانی، رایج)",
+     "start": "ایستگاه تله‌سیژ شمشک / روستای سپیدستان",
+     "grade": "غیرفنی ولی طولانی",
+     "src": "https://en.wikipedia.org/wiki/Sarakchal"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "جان‌پناه لجنی",
+     "ele": 3540,
+     "src": "https://en.wikipedia.org/wiki/Sarakchal"
+    }
+   ],
+   "season": null,
+   "hazards": "مسیر زمستانی جداگانه‌ای برای پرهیز از بهمن وجود دارد.",
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sarakchal",
+    "https://fa.wikipedia.org/wiki/%D8%B3%D8%B1%DA%A9%DA%86%D8%A7%D9%84",
+    "https://www.openstreetmap.org/node/7703534164"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 13,
+   "key": "oshtoran",
+   "fa": "اشترانکوه (سن‌بران)",
+   "en": "Oshtorankuh (Sanboran)",
+   "ele": 4150,
+   "eleMin": 4050,
+   "eleMax": 4250,
+   "eleSources": {
+    "en.wikipedia": 4050,
+    "OSM": 4081,
+    "fa.wikipedia سن‌بران": 4150,
+    "fa.wikipedia اشترانکوه": 4250
+   },
+   "eleAgree": 1,
+   "province": "لرستان",
+   "range": "زاگرس",
+   "lat": 33.34024,
+   "lon": 49.304445,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 4,
+   "routes": [
+    {
+     "name": "از دربند و طیان",
+     "start": "روستای دربند / ایستگاه قطار دربند ← روستای طیان",
+     "grade": "پاکوب مشخص با چشمه‌های دائمی؛ معمولاً با شب‌مانی",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%E2%80%8C%D8%A8%D8%B1%D8%A7%D9%86"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "پناهگاه گل‌گل (ظرفیت ~۳۰ نفر)",
+     "ele": 2700,
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%E2%80%8C%D8%A8%D8%B1%D8%A7%D9%86"
+    },
+    {
+     "name": "جان‌پناه چال‌کبود",
+     "ele": 3650,
+     "src": "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%E2%80%8C%D8%A8%D8%B1%D8%A7%D9%86"
+    }
+   ],
+   "season": null,
+   "hazards": "صعود زمستانی پرخطر: سرمای شدید، برف زیاد، بوران و کاهش دید، آبشارهای یخی.",
+   "notes": "ارتفاع در منابع بسیار متفاوت است (۴۰۵۰ تا ۴۲۵۰ متر).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oshtorankuh",
+    "https://fa.wikipedia.org/wiki/%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%86%DA%A9%D9%88%D9%87",
+    "https://fa.wikipedia.org/wiki/%D8%B3%D9%86%E2%80%8C%D8%A8%D8%B1%D8%A7%D9%86",
+    "https://www.openstreetmap.org/node/5137591760"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 14,
+   "key": "shirkuh",
+   "fa": "شیرکوه",
+   "en": "Shir Kuh",
+   "ele": 4055,
+   "eleMin": 4054,
+   "eleMax": 4055,
+   "eleSources": {
+    "en.wikipedia": 4055,
+    "OSM": 4054
+   },
+   "eleAgree": 2,
+   "province": "یزد",
+   "range": "کوهستان‌های مرکزی ایران",
+   "lat": 31.605607,
+   "lon": 54.067724,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 63,
+   "routes": [
+    {
+     "name": "اصلی",
+     "start": "منطقهٔ ییلاقی ده‌بالا (~۲۶۰۰ م، حدود ۲۰ کیلومتری تفت)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B4%DB%8C%D8%B1%DA%A9%D9%88%D9%87_%28%D8%AA%D9%81%D8%AA%29"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": "در زمستان سرد و پوشیده از برف.",
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shir_Kuh",
+    "https://fa.wikipedia.org/wiki/%D8%B4%DB%8C%D8%B1%DA%A9%D9%88%D9%87_%28%D8%AA%D9%81%D8%AA%29",
+    "https://www.openstreetmap.org/node/4425460409"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 15,
+   "key": "tochal",
+   "fa": "توچال",
+   "en": "Tochal",
+   "ele": 3964,
+   "eleMin": 3955,
+   "eleMax": 3964,
+   "eleSources": {
+    "en.wikipedia": 3964,
+    "fa.wikipedia": 3964,
+    "OSM": 3955
+   },
+   "eleAgree": 3,
+   "province": "تهران",
+   "range": "البرز مرکزی",
+   "lat": 35.884349,
+   "lon": 51.419877,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 65,
+   "routes": [
+    {
+     "name": "دربند ← شیرپلا ← سیاه‌سنگ (رایج‌ترین)",
+     "start": "دربند / سربند ← پس‌قلعه ← آبشار دوقلو",
+     "up": "از شیرپلا تا قله معمولاً ۳ تا ۴ ساعت",
+     "grade": "نیمهٔ دوم راه شیرپلا با کابل، نرده و پله ایمن شده",
+     "src": "https://fa.wikipedia.org/wiki/%D8%B4%DB%8C%D8%B1%D9%BE%D9%84%D8%A7"
+    },
+    {
+     "name": "جمشیدیه ← کلکچال ← پیازچال",
+     "start": "بوستان جمشیدیه",
+     "src": "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84"
+    },
+    {
+     "name": "درکه ← پلنگ‌چال",
+     "start": "میدان درکه",
+     "up": "درکه تا پلنگ‌چال ۲–۲٫۵ ساعت (~۶ کم)؛ پلنگ‌چال تا قله ۳–۴ ساعت",
+     "src": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%D9%86%DA%AF%E2%80%8C%DA%86%D8%A7%D9%84"
+    },
+    {
+     "name": "مسیر خاکی تله‌کابین",
+     "start": "ولنجک ← ایستگاه‌های ۲، ۵ و ۷",
+     "grade": "جادهٔ خاکی پرفرازونشیب حدود ۱۷ کیلومتر",
+     "src": "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "پناهگاه پلنگ‌چال (ظرفیت ۷۰)",
+     "ele": 2450,
+     "src": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%D9%86%DA%AF%E2%80%8C%DA%86%D8%A7%D9%84"
+    },
+    {
+     "name": "پناهگاه کلکچال",
+     "ele": 2600,
+     "src": "https://fa.wikipedia.org/wiki/%D9%BE%D9%86%D8%A7%D9%87%DA%AF%D8%A7%D9%87_%DA%A9%D9%84%DA%A9%E2%80%8C%DA%86%D8%A7%D9%84"
+    },
+    {
+     "name": "پناهگاه شیرپلا (ظرفیت ۱۵۰)",
+     "ele": 2750,
+     "src": "https://fa.wikipedia.org/wiki/%D8%B4%DB%8C%D8%B1%D9%BE%D9%84%D8%A7"
+    },
+    {
+     "name": "جان‌پناه امیری (سیاه‌سنگ)",
+     "ele": 3450,
+     "src": "https://fa.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86%E2%80%8C%D9%BE%D9%86%D8%A7%D9%87_%D8%B3%DB%8C%D8%A7%D9%87%E2%80%8C%D8%B3%D9%86%DA%AF"
+    },
+    {
+     "name": "ایستگاه هفتم تله‌کابین / هتل توچال",
+     "ele": 3700,
+     "src": "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84",
+     "note": "ویکی‌پدیای انگلیسی: ۳۷۴۰ م"
+    },
+    {
+     "name": "جان‌پناه قلهٔ توچال",
+     "src": "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84"
+    }
+   ],
+   "season": null,
+   "hazards": "صاعقه روی یال جنوبی (جان‌پناه امیری به یاد کوهنوردی ساخته شد که در ۱۳۷۳ در سیاه‌سنگ صاعقه‌زده شد).",
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tochal",
+    "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84",
+    "https://fa.wikipedia.org/wiki/%D8%B4%DB%8C%D8%B1%D9%BE%D9%84%D8%A7",
+    "https://fa.wikipedia.org/wiki/%D9%BE%D9%84%D9%86%DA%AF%E2%80%8C%DA%86%D8%A7%D9%84",
+    "https://www.openstreetmap.org/node/27557312"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 16,
+   "key": "taftan",
+   "fa": "تفتان",
+   "en": "Taftan",
+   "ele": 3941,
+   "eleMin": 3927,
+   "eleMax": 3941,
+   "eleSources": {
+    "en.wikipedia": 3941,
+    "fa.wikipedia": 3941,
+    "OSM": 3927
+   },
+   "eleAgree": 3,
+   "province": "سیستان و بلوچستان",
+   "range": "آتشفشانی (شرق ایران)",
+   "lat": 28.600556,
+   "lon": 61.133717,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 134,
+   "routes": [
+    {
+     "name": "شترراه (مسیر استاندارد، یال غربی)",
+     "start": "اردوگاه دره‌گل (۲۴۹۳ م)",
+     "up": "پناهگاه تا قله ۳–۴ ساعت",
+     "grade": "طولانی‌تر از تنگه گلو",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%AA%D9%81%D8%AA%D8%A7%D9%86"
+    },
+    {
+     "name": "تنگه گلو",
+     "start": "اردوگاه دره‌گل",
+     "up": "حدود ۳ ساعت تا پناهگاه",
+     "grade": "گلوگاه باریک و حادثه‌خیز؛ مسیر استاندارد نیست",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%AA%D9%81%D8%AA%D8%A7%D9%86"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "اردوگاه دره‌گل",
+     "ele": 2493,
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%AA%D9%81%D8%AA%D8%A7%D9%86"
+    },
+    {
+     "name": "پناهگاه صُبح",
+     "ele": 3228,
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%AA%D9%81%D8%AA%D8%A7%D9%86"
+    }
+   ],
+   "season": null,
+   "hazards": "بادهای سنگین و سرد زمستانی (مسیر ۳ ساعته تا پناهگاه ممکن است بیش از ۶ ساعت شود)؛ آتشفشان نیمه‌فعال.",
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taftan_%28volcano%29",
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%AA%D9%81%D8%AA%D8%A7%D9%86",
+    "https://www.openstreetmap.org/node/4393146844"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 17,
+   "key": "karkas",
+   "fa": "کرکس",
+   "en": "Karkas",
+   "ele": 3895,
+   "eleMin": 3885,
+   "eleMax": 3896,
+   "eleSources": {
+    "en.wikipedia": 3895,
+    "Wikidata": 3896,
+    "OSM": 3885
+   },
+   "eleAgree": 3,
+   "province": "اصفهان",
+   "range": "کوهستان کرکس",
+   "lat": 33.455439,
+   "lon": 51.799767,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 49,
+   "routes": [
+    {
+     "name": "جنوبی (متداول‌ترین)",
+     "start": "روستای کشه",
+     "up": "۵ تا ۷ ساعت",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86_%DA%A9%D8%B1%DA%A9%D8%B3"
+    },
+    {
+     "name": "شرقی",
+     "start": "روستای طامه",
+     "up": "۷ تا ۸ ساعت",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86_%DA%A9%D8%B1%DA%A9%D8%B3"
+    },
+    {
+     "name": "شمال‌شرقی",
+     "start": "روستای اوره",
+     "up": "حدود ۶ ساعت",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86_%DA%A9%D8%B1%DA%A9%D8%B3"
+    },
+    {
+     "name": "شمال‌غربی",
+     "start": "روستای بیدهند",
+     "up": "حدود ۶ ساعت",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86_%DA%A9%D8%B1%DA%A9%D8%B3"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karkas_Mountains",
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86_%DA%A9%D8%B1%DA%A9%D8%B3",
+    "https://www.openstreetmap.org/node/314360005"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 18,
+   "key": "lalehzar",
+   "fa": "لاله‌زار",
+   "en": "Mount Lalehzar",
+   "ele": 4374,
+   "eleMin": 4374,
+   "eleMax": 4374,
+   "eleSources": {
+    "fa.wikipedia": 4374,
+    "OSM": 4374
+   },
+   "eleAgree": 2,
+   "province": "کرمان",
+   "range": "کوهستان‌های مرکزی ایران",
+   "lat": 29.403061,
+   "lon": 56.814714,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 249,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D9%84%D8%A7%D9%84%D9%87%E2%80%8C%D8%B2%D8%A7%D8%B1",
+    "https://www.openstreetmap.org/node/4100767773"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 19,
+   "key": "jupar",
+   "fa": "جوپار",
+   "en": "Mount Jupar",
+   "ele": 4135,
+   "eleMin": 4135,
+   "eleMax": 4156,
+   "eleSources": {
+    "fa.wikipedia": 4135,
+    "OSM": 4156
+   },
+   "eleAgree": 1,
+   "province": "کرمان",
+   "range": "کوهستان‌های مرکزی ایران",
+   "lat": 29.910786,
+   "lon": 57.201375,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 34,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "ویکی‌پدیای فارسی «بیش از ۴۱۳۵ متر» و OSM ۴۱۵۶ متر ثبت کرده است.",
+   "sources": [
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%AC%D9%88%D9%BE%D8%A7%D8%B1",
+    "https://www.openstreetmap.org/node/4100767771"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 20,
+   "key": "sahand",
+   "fa": "سهند (کمال)",
+   "en": "Sahand",
+   "ele": 3707,
+   "eleMin": 3704,
+   "eleMax": 3707,
+   "eleSources": {
+    "en.wikipedia": 3707,
+    "fa.wikipedia": 3707,
+    "OSM": 3704
+   },
+   "eleAgree": 3,
+   "province": "آذربایجان شرقی",
+   "range": "آذربایجان (آتشفشانی)",
+   "lat": 37.730005,
+   "lon": 46.499935,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 27,
+   "routes": [],
+   "shelters": [],
+   "season": "بهار و تابستان",
+   "hazards": null,
+   "notes": "بلندترین قلهٔ سهند «کمال» نام دارد. کوهنوردی در بهار و تابستان (ویکی‌پدیای فارسی).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sahand",
+    "https://fa.wikipedia.org/wiki/%D8%B3%D9%87%D9%86%D8%AF",
+    "https://www.openstreetmap.org/node/3208168908"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 21,
+   "key": "alvand",
+   "fa": "الوند",
+   "en": "Alvand",
+   "ele": 3580,
+   "eleMin": 3580,
+   "eleMax": 3607,
+   "eleSources": {
+    "en.wikipedia": 3580,
+    "fa.wikipedia (فهرست قله‌ها)": 3580,
+    "fa.wikipedia (جعبه)": 3607
+   },
+   "eleAgree": 2,
+   "province": "همدان",
+   "range": "زاگرس",
+   "lat": 34.664167,
+   "lon": 48.486667,
+   "coordSrc": "Wikipedia",
+   "coordDiffM": null,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "مختصات فقط از ویکی‌پدیا (نقطهٔ قله در OSM با این نام پیدا نشد).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alvand",
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86_%D8%A7%D9%84%D9%88%D9%86%D8%AF"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 22,
+   "key": "paraw",
+   "fa": "پراو",
+   "en": "Mount Paraw",
+   "ele": 3390,
+   "eleMin": 3386,
+   "eleMax": 3404,
+   "eleSources": {
+    "en.wikipedia": 3390,
+    "Wikidata": 3386,
+    "OSM": 3404
+   },
+   "eleAgree": 3,
+   "province": "کرمانشاه",
+   "range": "زاگرس",
+   "lat": 34.418351,
+   "lon": 47.243829,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 57,
+   "routes": [
+    {
+     "name": "رایج",
+     "start": "روستای چالابه",
+     "src": "https://en.wikipedia.org/wiki/Mount_Paraw"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "دو جان‌پناه و یک پناهگاه در کوهستان پراو ساخته شده (ویکی‌پدیای فارسی). غار ژرف جوجار در این کوهستان است.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Paraw",
+    "https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D8%A7%D9%88",
+    "https://www.openstreetmap.org/node/8243491914"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 23,
+   "key": "shahvar",
+   "fa": "شاهوار",
+   "en": "Mount Shahvar",
+   "ele": 3945,
+   "eleMin": 3894,
+   "eleMax": 3945,
+   "eleSources": {
+    "fa.wikipedia": 3945,
+    "Wikidata": 3945,
+    "OSM": 3894
+   },
+   "eleAgree": 2,
+   "province": "سمنان",
+   "range": "البرز شرقی",
+   "lat": 36.576205,
+   "lon": 54.763723,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 332,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "بلندترین قلهٔ استان سمنان و البرز شرقی؛ OSM ارتفاع را ۳۸۹۴ متر ثبت کرده است.",
+   "sources": [
+    "https://fa.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%E2%80%8C%D9%88%D8%A7%D8%B1",
+    "https://www.openstreetmap.org/node/6863493708"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 24,
+   "key": "bazman",
+   "fa": "بزمان",
+   "en": "Bazman",
+   "ele": 3490,
+   "eleMin": 3488,
+   "eleMax": 3490,
+   "eleSources": {
+    "en.wikipedia": 3490,
+    "fa.wikipedia": 3490,
+    "OSM": 3488
+   },
+   "eleAgree": 3,
+   "province": "سیستان و بلوچستان",
+   "range": "آتشفشانی (جنوب‌شرق)",
+   "lat": 28.076125,
+   "lon": 60.011076,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 33,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bazman",
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%A8%D8%B2%D9%85%D8%A7%D9%86",
+    "https://www.openstreetmap.org/node/6052462586"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 25,
+   "key": "kolakchal",
+   "fa": "کلکچال",
+   "en": "Kolakchal",
+   "ele": 3350,
+   "eleMin": 3341,
+   "eleMax": 3350,
+   "eleSources": {
+    "en.wikipedia (توچال)": 3350,
+    "Wikidata": 3350,
+    "OSM": 3341
+   },
+   "eleAgree": 3,
+   "province": "تهران",
+   "range": "البرز مرکزی (توچال)",
+   "lat": 35.858275,
+   "lon": 51.45633,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 202,
+   "routes": [
+    {
+     "name": "جمشیدیه (مهم‌ترین)",
+     "start": "بوستان جمشیدیه (انتهای خیابان فیضیه، نیاوران)",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%DA%A9%E2%80%8C%DA%86%D8%A7%D9%84"
+    },
+    {
+     "name": "گلاب‌دره / درهٔ وزباد",
+     "start": "گلاب‌دره یا وزباد",
+     "src": "https://en.wikipedia.org/wiki/Tochal"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "پناهگاه کلکچال",
+     "ele": 2600,
+     "src": "https://fa.wikipedia.org/wiki/%D9%BE%D9%86%D8%A7%D9%87%DA%AF%D8%A7%D9%87_%DA%A9%D9%84%DA%A9%E2%80%8C%DA%86%D8%A7%D9%84"
+    }
+   ],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tochal",
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%DA%A9%E2%80%8C%DA%86%D8%A7%D9%84",
+    "https://www.openstreetmap.org/node/5825487118"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 26,
+   "key": "darabad",
+   "fa": "دارآباد",
+   "en": "Darabad peak",
+   "ele": 3180,
+   "eleMin": 3180,
+   "eleMax": 3180,
+   "eleSources": {
+    "OSM": 3180
+   },
+   "eleAgree": 1,
+   "province": "تهران",
+   "range": "البرز مرکزی (توچال)",
+   "lat": 35.861468,
+   "lon": 51.497889,
+   "coordSrc": "OSM",
+   "coordDiffM": null,
+   "routes": [],
+   "shelters": [
+    {
+     "name": "پناهگاه قلهٔ دارآباد",
+     "src": "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84"
+    }
+   ],
+   "season": null,
+   "hazards": null,
+   "notes": "فقط یک منبع (OSM) برای ارتفاع و مختصات؛ پیش از برنامه با نقشهٔ محلی چک کنید.",
+   "sources": [
+    "https://www.openstreetmap.org/node/4625418414",
+    "https://fa.wikipedia.org/wiki/%D9%82%D9%84%D9%87_%D8%AA%D9%88%DA%86%D8%A7%D9%84"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 27,
+   "key": "binalud",
+   "fa": "بینالود",
+   "en": "Mount Binalud",
+   "ele": 3220,
+   "eleMin": 3211,
+   "eleMax": 3231,
+   "eleSources": {
+    "en.wikipedia (OpenTopoMap)": 3220,
+    "fa.wikipedia": 3211,
+    "OSM": 3231
+   },
+   "eleAgree": 3,
+   "province": "خراسان رضوی",
+   "range": "بینالود",
+   "lat": 36.426722,
+   "lon": 58.847551,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 149,
+   "routes": [
+    {
+     "name": "جبههٔ شمالی",
+     "start": "روستای فریزی (گلبهار) ← یال فریزی ← درهٔ سیب",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%88%D8%AF"
+    },
+    {
+     "name": "جبههٔ جنوبی",
+     "start": "روستای صومعه (۲۰ کم نیشابور) ← کتل نردبان",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%88%D8%AF"
+    }
+   ],
+   "shelters": [
+    {
+     "name": "جان‌پناه ایمانی (شمالی)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%88%D8%AF"
+    },
+    {
+     "name": "جان‌پناه مدرس (شمالی)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%88%D8%AF"
+    },
+    {
+     "name": "جان‌پناه دو شهید (جنوبی)",
+     "src": "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%88%D8%AF"
+    }
+   ],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Binalud",
+    "https://fa.wikipedia.org/wiki/%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%88%D8%AF",
+    "https://www.openstreetmap.org/node/341186261"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 28,
+   "key": "dorfak",
+   "fa": "درفک",
+   "en": "Dorfak",
+   "ele": 2714,
+   "eleMin": 2714,
+   "eleMax": 2734,
+   "eleSources": {
+    "Wikidata": 2714,
+    "OSM": 2714,
+    "fa.wikipedia": 2734
+   },
+   "eleAgree": 2,
+   "province": "گیلان",
+   "range": "البرز غربی",
+   "lat": 36.890496,
+   "lon": 49.699287,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 6,
+   "routes": [
+    {
+     "name": "جبههٔ شرقی",
+     "start": "سیاهکل ← دیلمان ← شاه‌شهیدان ← اربناب",
+     "src": "https://fa.wikipedia.org/wiki/%D8%AF%D8%B1%D9%81%DA%A9"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": null,
+   "sources": [
+    "https://fa.wikipedia.org/wiki/%D8%AF%D8%B1%D9%81%DA%A9",
+    "https://www.openstreetmap.org/node/5798927098"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 29,
+   "key": "genow",
+   "fa": "گنو",
+   "en": "Mount Genow",
+   "ele": 2347,
+   "eleMin": 2347,
+   "eleMax": 2350,
+   "eleSources": {
+    "fa.wikipedia": 2347,
+    "Wikidata": 2347,
+    "OSM": 2350
+   },
+   "eleAgree": 3,
+   "province": "هرمزگان",
+   "range": "زاگرس جنوبی",
+   "lat": 27.425963,
+   "lon": 56.171712,
+   "coordSrc": "OSM + Wikipedia",
+   "coordDiffM": 7908,
+   "routes": [],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "مختصات ویکی‌داده حدود ۸ کیلومتر با نقطهٔ قله در OSM فاصله دارد؛ مختصات OSM استفاده شده است.",
+   "sources": [
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%DA%AF%D9%86%D9%88",
+    "https://www.openstreetmap.org/node/11770359045"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": 30,
+   "key": "shahjahan",
+   "fa": "شاه‌جهان",
+   "en": "Mount Shahjahan",
+   "ele": 3080,
+   "eleMin": 3067,
+   "eleMax": 3080,
+   "eleSources": {
+    "fa.wikipedia": 3080,
+    "Wikidata": 3080,
+    "OSM": 3067
+   },
+   "eleAgree": 3,
+   "province": "خراسان شمالی",
+   "range": "کپه‌داغ–بینالود",
+   "lat": 37.032724,
+   "lon": 57.900326,
+   "coordSrc": "OSM",
+   "coordDiffM": null,
+   "routes": [
+    {
+     "name": "رایج",
+     "start": "روستای بانیدر (امکان شب‌مانی در روستا)",
+     "src": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%B4%D8%A7%D9%87_%D8%AC%D9%87%D8%A7%D9%86"
+    }
+   ],
+   "shelters": [],
+   "season": null,
+   "hazards": null,
+   "notes": "مختصات فقط از OSM (ویکی‌پدیا مختصات ندارد).",
+   "sources": [
+    "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%87_%D8%B4%D8%A7%D9%87_%D8%AC%D9%87%D8%A7%D9%86",
+    "https://en.wikipedia.org/wiki/Mount_Shahjahan",
+    "https://www.openstreetmap.org/node/5324918004"
+   ],
+   "checked": "2026-12-17"
+  }
+ ]
+}

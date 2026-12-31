@@ -1,0 +1,23 @@
+{{Short description|Mountain range in Isfahan Province, Iran}}
+{{Infobox mountain
+| fetchwikidata = ALL
+| name = Karkas Mountains
+| pushpin_map = Iran
+}}
+The '''Karkas mountain chain''' ({{langx|fa|کوهستان كركس or رشته‌کوه کرکس}} ''Reshteh kuh-e Karkas'') is a mountain range in central Iran. Having a northwest-southeast direction, it is stretched from [[Kashan]] to [[Ardestan]] for more than 100 kilometres. With an elevation of 3895 metres, the highest peak of the Karkas Mountains is Mount Karkas which is situated close to [[Natanz]].<ref>Microsoft Encarta World Atlas, 2001, Microsoft Corporation</ref>
+
+== Etymology ==
+Although in [[Persian language|Persian]] ''karkas'' means [[vulture]], it is possible that the name of this mountain chain is derived from the settlement activity of the ancient [[Kassites]] in the area, because in the ancient [[Assyria]]n language ''Kar-Kassi'' means "town or land of the [[Kassites]]" (modified interpretation after [[Roman Ghirshman]], 1954).
+
+==Geology==
+The Karkas Mountains were formed mainly during the Eocene volcanism. Located in the [[Central Iranian Range|Sahand-Bazman]] [[volcanic]] and [[plutonic]] belt, this mountain range is composed predominantly of the [[Eocene]] [[volcanic rock]]s of the [[Tertiary period|Tertiary]] [[volcanism]]. Aside from the Tertiary [[igneous]] ([[plutonic]] and [[volcanic]]) rocks, there are also [[Pyroclastic rock|pyroclastic]] and [[sedimentary rock|sedimentary]] rocks. There is a [[Precambrian]]-[[Paleozoic]] basement in the central part of this mountain chain.<ref>Geological Map of Iran, [[National Geoscience Database of Iran]], www.ngdir.ir</ref>
+
+==References==
+{{Reflist}}
+
+{{coord|33|27|21|N|51|48|00|E|display=title|region:IR_type:mountain_source:dewiki}}
+
+[[Category:Central Iranian Range]]
+[[Category:Mountains of Isfahan Province]]
+[[Category:Mountaineering in Iran]]
+[[Category:Mountains of Iran]]
