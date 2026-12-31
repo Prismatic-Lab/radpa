@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  id-token: write
+  attestations: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -37,11 +39,20 @@ jobs:
       - name: Clean key
         if: always()
         run: rm -rf $RUNNER_TEMP/sign
+      - name: Checksums
+        run: (cd dist && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt)
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            dist/*.apk
+            dist/SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
           name: radpa-apk
-          path: dist/*.apk
+          path: |
+            dist/*.apk
+            dist/SHA256SUMS.txt
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh release create "$GITHUB_REF_NAME" dist/*.apk --title "ردپا $GITHUB_REF_NAME" --notes "APK امضاشده، ساخته‌شده با GitHub Actions." || gh release upload "$GITHUB_REF_NAME" dist/*.apk --clobber
+        run: gh release create "$GITHUB_REF_NAME" dist/*.apk dist/SHA256SUMS.txt --title "ردپا $GITHUB_REF_NAME" --notes "APK امضاشده، ساخته‌شده با GitHub Actions." || gh release upload "$GITHUB_REF_NAME" dist/*.apk dist/SHA256SUMS.txt --clobber
