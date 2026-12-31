@@ -41,7 +41,7 @@ jobs:
         run: rm -rf $RUNNER_TEMP/sign
       - name: Checksums
         run: (cd dist && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt)
-      - uses: actions/attest-build-provenance@v2
+      - uses: actions/attest-build-provenance@v4
         with:
           subject-path: |
             dist/*.apk
